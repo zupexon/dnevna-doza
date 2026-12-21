@@ -157,6 +157,246 @@
 "label": "365Scores",
 "url": "https://www.365scores.com/news/?p=2791"
 }
+],
+"games": [
+{
+"team": "Liverpool",
+"sport": "nogomet",
+"color": "#c8102e",
+"items": [
+{
+"date": "2026-12-26",
+"time": "18:30",
+"opp": "Hull City",
+"home": false,
+"comp": "Premier League"
+},
+{
+"date": "2026-12-30",
+"time": "21:15",
+"opp": "Aston Villa",
+"home": false,
+"comp": "Premier League"
+},
+{
+"date": "2027-01-02",
+"time": null,
+"opp": "Coventry City",
+"home": true,
+"comp": "Premier League"
+}
+]
+},
+{
+"team": "Barcelona",
+"sport": "nogomet",
+"color": "#a50044",
+"items": [
+{
+"date": "2027-01-02",
+"time": null,
+"opp": "Espanyol",
+"home": true,
+"comp": "La Liga"
+},
+{
+"date": "2027-01-10",
+"time": null,
+"opp": "Osasuna",
+"home": true,
+"comp": "La Liga"
+}
+],
+"note": "Do 2. januarja ima Barça božični premor."
+},
+{
+"team": "LA Lakers",
+"sport": "košarka",
+"color": "#552583",
+"items": [
+{
+"date": "2026-12-24",
+"time": "04:00",
+"opp": "Denver Nuggets",
+"home": true,
+"comp": "NBA"
+},
+{
+"date": "2026-12-25",
+"time": "23:00",
+"opp": "Philadelphia 76ers",
+"home": true,
+"comp": "NBA, božična tekma"
+},
+{
+"date": "2026-12-28",
+"time": "03:00",
+"opp": "Memphis Grizzlies",
+"home": true,
+"comp": "NBA"
+},
+{
+"date": "2026-12-30",
+"time": "04:30",
+"opp": "Houston Rockets",
+"home": true,
+"comp": "NBA"
+}
+]
+},
+{
+"team": "San Antonio Spurs",
+"sport": "košarka",
+"color": "#8a8d8f",
+"items": [
+{
+"date": "2026-12-24",
+"time": "01:30",
+"opp": "Brooklyn Nets",
+"home": false,
+"comp": "NBA"
+},
+{
+"date": "2026-12-25",
+"time": "18:00",
+"opp": "New York Knicks",
+"home": false,
+"comp": "NBA, božična tekma"
+},
+{
+"date": "2026-12-28",
+"time": "02:00",
+"opp": "Atlanta Hawks",
+"home": true,
+"comp": "NBA"
+},
+{
+"date": "2026-12-30",
+"time": "02:00",
+"opp": "Memphis Grizzlies",
+"home": false,
+"comp": "NBA"
+}
+]
+},
+{
+"team": "Cedevita Olimpija",
+"sport": "košarka",
+"color": "#00843d",
+"items": [
+{
+"date": "2026-12-23",
+"time": "20:00",
+"opp": "Le Mans Sarthe",
+"home": false,
+"comp": "EuroCup"
+}
+]
+},
+{
+"team": "NK Olimpija",
+"sport": "nogomet",
+"color": "#00a650",
+"items": [
+{
+"date": "2027-01-31",
+"time": "14:00",
+"opp": "Bravo",
+"home": true,
+"comp": "Prva liga"
+}
+],
+"note": "Prva liga je na zimskem premoru."
+}
+],
+"finance": {
+"title": "Zakaj je čas tvoj največji kapital",
+"concept": "Obrestno obrestovanje",
+"paras": [
+"Albert Einstein naj bi obrestno obrestovanje imenoval osmo čudo sveta. Verjetno tega ni nikoli rekel, ideja pa vseeno drži. **Obrestno obrestovanje** (ko dobiš obresti ne le na denar, ki si ga vložil, ampak tudi na obresti, ki si jih že zaslužil) pomeni, da denar raste kot snežna kepa: na začetku počasi, nato vse hitreje.",
+"Poglej primer. Če pri 20 letih vsak mesec odložiš 100 € in jih vložiš v nekaj, kar v povprečju prinese 7 % na leto (približno dolgoročno povprečje širokih delniških skladov, a brez zagotovila), boš do 60. leta vplačal 48.000 €. Na računu pa boš imel okoli 260.000 €. Več kot 200.000 € so torej obresti na obresti.",
+"Če z istim začneš pri 30 letih, boš do 60. vplačal 36.000 € in imel okoli 120.000 €. Deset let zamude te stane več kot polovico končnega zneska. Zato pravijo, da je najboljši čas za začetek včeraj, drugi najboljši pa danes.",
+"Isto pravilo deluje tudi v obratni smeri. Pri kreditnih karticah in hitrih posojilih obresti rastejo na obresti proti tebi, zato je dolg z visokimi obrestmi prvi, ki ga odplačaš."
+],
+"bars": [
+{
+"label": "Začneš pri 20",
+"paid": 48000,
+"total": 260000
+},
+{
+"label": "Začneš pri 30",
+"paid": 36000,
+"total": 120000
+}
+],
+"tip": "Pravilo 72: deli 72 z letno obrestno mero in dobiš, v koliko letih se denar podvoji. Pri 7 % je to približno 10 let."
+},
+"hack": {
+"title": "10 minut jutranje svetlobe",
+"area": "Spanje in energija",
+"paras": [
+"Telo ima notranjo uro (**cirkadiani ritem**, približno 24-urni cikel, ki uravnava spanec, budnost in hormone). Najmočnejši signal, ki to uro nastavi, je svetloba, še posebej zjutraj.",
+"Ko si kmalu po vstajanju nekaj minut na dnevni svetlobi, možgani dobijo sporočilo, da se je dan začel. Zato zvečer prej postaneš zaspan in lažje zaspiš. Tudi oblačen dan je zunaj nekajkrat svetlejši od dobro osvetljene sobe, zato okno ne zadošča povsem.",
+"**Kako:** v prvi uri po vstajanju pojdi za 5 do 10 minut ven (ob oblačnem vremenu za 15 do 20). Ne glej naravnost v sonce. Lahko združiš s sprehodom do avtobusa ali s kavo na balkonu. Zvečer pa naredi obratno: manj močne luči in zaslonov."
+]
+},
+"quiz": [
+{
+"q": "Skozi katero ožino gre približno petina vse nafte na svetu?",
+"o": [
+"Bab el Mandeb",
+"Hormuška ožina",
+"Bospor",
+"Gibraltar"
+],
+"a": 1,
+"why": "Hormuška ožina leži med Iranom in Omanom."
+},
+{
+"q": "Kateri državi so Huti tesni zavezniki?",
+"o": [
+"Savdska Arabija",
+"Turčija",
+"Iran",
+"Egipt"
+],
+"a": 2,
+"why": "Huti so šiitsko gibanje, ki ga podpira Iran."
+},
+{
+"q": "Kdo je novi izraelski premier?",
+"o": [
+"Gadi Eisenkot",
+"Yair Lapid",
+"Benny Gantz",
+"Naftali Bennett"
+],
+"a": 0,
+"why": "Eisenkot je nekdanji načelnik generalštaba, ki je nasledil Netanjahuja."
+},
+{
+"q": "Za kaj je bila prvotno narejena raketa S-200?",
+"o": [
+"Za napade na ladje",
+"Za sestreljevanje letal",
+"Za izstrelitev satelitov",
+"Za napade na tanke"
+],
+"a": 1,
+"why": "S-200 je sovjetska protiletalska raketa, ki jo Ukrajina predeluje za napade na tla."
+},
+{
+"q": "Koliko glasov potrebuje ameriški Kongres, da preglasi predsednikov veto?",
+"o": [
+"Navadno večino",
+"Tri petine",
+"Dve tretjini v obeh domovih",
+"Soglasje"
+],
+"a": 2,
+"why": "Za to je potrebna dvotretjinska večina v predstavniškem domu in senatu."
+}
 ]
 }
 ]
