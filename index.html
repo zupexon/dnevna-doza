@@ -149,7 +149,7 @@ function fromHash(){
   if(m||!issues.length)render(Math.max(0,i));
 }
 
-fetch('issues.json').then(r=>r.json()).then(a=>{
+fetch('issues.json',{cache:'no-cache'}).then(r=>r.json()).then(a=>{
   issues=a.filter(x=>x&&x.date).sort((p,q)=>q.date.localeCompare(p.date));
   document.getElementById('pick').innerHTML=issues.map((x,k)=>`<option value="${k}">${k?esc(short(x.date)):'Danes · '+esc(short(x.date))}</option>`).join('');
   document.getElementById('list').innerHTML=issues.map(x=>`<li><a href="#d-${esc(x.date)}"><b>${esc(nice(x.date))}</b>${esc(x.headline)}</a></li>`).join('');
