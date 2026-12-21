@@ -206,7 +206,7 @@ function games(g){
   ${t.note?`<p class="note">${esc(t.note)}</p>`:''}</div>`).join('')}</div>`;
 }
 
-const SECT=[['svet','Svet'],['kviz','Kviz'],['zanimivosti','Zanimivosti'],['psihologija','Psihologija'],['filozofija','Filozofija'],['finance','Finance'],['trik','Življenjski trik'],['sport','Šport'],['beseda','Beseda dneva'],['arhiv','Arhiv']];
+const SECT=[['svet','Svet'],['kviz','Kviz'],['zanimivosti','Zanimivosti'],['nadanasnjidan','Na današnji dan'],['psihologija','Psihologija'],['filozofija','Filozofija'],['finance','Finance'],['trik','Življenjski trik'],['sport','Šport'],['beseda','Beseda dneva'],['arhiv','Arhiv']];
 
 function render(i){
   const x=issues[i];if(!x)return;
@@ -221,8 +221,9 @@ function render(i){
   ${quiz(x.quiz)}
   <section id="zanimivosti" class="alt"><div class="wrap"><p class="lab">Pet zanimivosti</p><h2>In zakaj je tako</h2><ol class="facts">
     ${(x.facts||[]).map((f,k)=>`<li><span class="n">${k+1}</span><b>${md(f.title)}</b><p>${md(f.text)}</p></li>`).join('')}</ol></div></section>
-  <section id="psihologija"><div class="wrap"><p class="lab">Psihologija</p><h2>${esc(x.psych?.title)}</h2><span class="k">${esc(x.psych?.concept)}</span><div class="col">${paras(x.psych?.paras)}</div></div></section>
-  <section id="filozofija" class="alt"><div class="wrap"><p class="lab">Filozofija</p><h2>${esc(x.philo?.title)}</h2><span class="k">${esc(x.philo?.concept)}</span><div class="col">${paras(x.philo?.paras)}
+  ${x.onthisday?`<section id="nadanasnjidan"><div class="wrap"><p class="lab">Na današnji dan</p><h2>${esc(x.onthisday.year)}: ${esc(x.onthisday.title)}</h2><div class="col">${fig(x.onthisday.img)}${paras(x.onthisday.paras)}</div></div></section>`:''}
+  <section id="psihologija" class="alt"><div class="wrap"><p class="lab">Psihologija</p><h2>${esc(x.psych?.title)}</h2><span class="k">${esc(x.psych?.concept)}</span><div class="col">${paras(x.psych?.paras)}</div></div></section>
+  <section id="filozofija"><div class="wrap"><p class="lab">Filozofija</p><h2>${esc(x.philo?.title)}</h2><span class="k">${esc(x.philo?.concept)}</span><div class="col">${paras(x.philo?.paras)}
     ${x.philo?.question?`<p class="q">${md(x.philo.question)}</p>`:''}</div></div></section>
   ${fin(x.finance)}
   ${x.hack?`<section id="trik"><div class="wrap"><p class="lab">Življenjski trik</p><div class="hack"><span class="k">${esc(x.hack.area)}</span><h2>${esc(x.hack.title)}</h2><div class="col">${paras(x.hack.paras)}</div></div></div></section>`:''}

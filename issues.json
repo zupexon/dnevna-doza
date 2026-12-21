@@ -397,6 +397,22 @@
 "a": 2,
 "why": "Za to je potrebna dvotretjinska večina v predstavniškem domu in senatu."
 }
-]
+],
+"onthisday": {
+"year": 1968,
+"title": "Prvič okoli Lune",
+"paras": [
+"Na današnji dan pred 58 leti, 21. decembra 1968, so z rta Canaveral na Floridi izstrelili raketo Saturn V z misijo **Apollo 8**. V kapsuli so bili trije astronavti: Frank Borman, Jim Lovell in Bill Anders. Njihova naloga je bila nekaj, česar ni naredil še nihče: zapustiti Zemljino orbito (krožno pot okoli Zemlje) in poleteti do Lune.",
+"Načrt je bil drzen in pospešen. Ameriška vesoljska agencija NASA se je bala, da jo bo Sovjetska zveza prehitela v vesoljski tekmi (tekmovanju med ZDA in Sovjetsko zvezo, kdo bo prvi osvojil vesolje), zato so misijo, ki naj bi bila le preizkus v Zemljini orbiti, v nekaj mesecih spremenili v polet do Lune. Saturn V s posadko pred tem ni nikoli letel.",
+"Po treh dneh so prispeli do Lune in jo desetkrat obkrožili. Na božični večer je Bill Anders skozi okno zagledal Zemljo, ki se je dvigala nad sivim Luninim obzorjem, in hitro posnel fotografijo. Imenujemo jo *Earthrise* (vzhod Zemlje) in je ena najbolj znanih fotografij vseh časov. Mnogi menijo, da je spodbudila okoljsko gibanje, ker je prvič pokazala, kako majhna in krhek je naš planet.",
+"Isti večer so astronavti v živem televizijskem prenosu, ki ga je spremljala morda četrtina človeštva, brali začetek Svetega pisma. Ko so se 27. decembra varno vrnili v Tihi ocean, je bila pot do pristanka na Luni odprta. Ta se je zgodil le sedem mesecev kasneje, julija 1969."
+],
+"img": {
+"file": "NASA-Apollo8-Dec24-Earthrise.jpg",
+"caption": "Earthrise: Zemlja vzhaja nad Luno, posneto z Apolla 8 na božični večer 1968.",
+"credit": "Bill Anders / NASA",
+"license": "javna last"
+}
+}
 }
 ]
