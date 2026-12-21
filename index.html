@@ -63,6 +63,7 @@ h3{font-size:22px;line-height:1.2;font-weight:700;margin:36px 0 10px}
 #arhiv a{display:block;text-decoration:none;color:var(--ink);background:var(--soft);border-radius:12px;padding:14px 16px;min-height:44px}
 #arhiv a b{display:block;font:700 14px Archivo,sans-serif;color:var(--blue)}
 #arhiv a.on{outline:2px solid var(--blue)}
+figure{margin:8px 0 22px}figure img{width:100%;max-height:440px;object-fit:cover;border-radius:12px;display:block;background:var(--soft)}figcaption{font-size:14px;color:var(--mute);margin-top:8px;line-height:1.45}figcaption span{display:block;font-size:13px}
 footer{padding-block:28px;color:var(--mute);font-size:14px}
 @media(max-width:760px){.hero,.two{grid-template-columns:minmax(0,1fr)}#sun{max-width:420px}}
 @media(prefers-reduced-motion:no-preference){#sun .ray{transform-origin:center;animation:spin 60s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}}
@@ -99,6 +100,8 @@ const dt=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
 const nice=s=>{const d=dt(s);return `${D[d.getDay()]}, ${d.getDate()}. ${M[d.getMonth()]} ${d.getFullYear()}`};
 const short=s=>{const d=dt(s);return `${d.getDate()}. ${d.getMonth()+1}. ${d.getFullYear()}`};
 let issues=[];
+const fp=f=>encodeURIComponent(String(f).replace(/ /g,'_'));
+const fig=i=>i&&i.file?`<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/${fp(i.file)}?width=1200" alt="${esc(i.caption)}" loading="lazy"><figcaption>${esc(i.caption)} <span>Foto: <a href="https://commons.wikimedia.org/wiki/File:${fp(i.file)}" target="_blank" rel="noopener">${esc(i.credit)}</a>, ${esc(i.license)}</span></figcaption></figure>`:'';
 
 function sun(s){
   const d=dt(s),start=new Date(d.getFullYear(),0,0),n=Math.round((d-start)/864e5);
@@ -126,7 +129,7 @@ function render(i){
   const paras=a=>(a||[]).map(p=>`<p>${md(p)}</p>`).join('');
   document.getElementById('main').innerHTML=`
   <section id="svet"><div class="wrap"><p class="lab">Kaj se dogaja v svetu</p><h2>${esc(x.headline)}</h2><div class="col">
-    ${(x.world||[]).map(w=>`<h3>${esc(w.title)}</h3>${paras(w.paras)}`).join('')}</div></div></section>
+    ${(x.world||[]).map(w=>`<h3>${esc(w.title)}</h3>${fig(w.img)}${paras(w.paras)}`).join('')}</div></div></section>
   <section id="zanimivosti"><div class="wrap"><p class="lab">Pet zanimivosti</p><h2>In zakaj je tako</h2><ol class="facts">
     ${(x.facts||[]).map((f,k)=>`<li><span class="n">${k+1}</span><b>${md(f.title)}</b><p>${md(f.text)}</p></li>`).join('')}</ol></div></section>
   <section id="psihologija"><div class="wrap"><p class="lab">Psihologija</p><h2>${esc(x.psych?.title)}</h2><span class="k">${esc(x.psych?.concept)}</span><div class="col">${paras(x.psych?.paras)}</div></div></section>
