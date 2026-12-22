@@ -109,6 +109,7 @@ function narisi(nov){
   $('steps').innerHTML=igra.case.map((_,k)=>`<li class="${k===i&&!igra.konecIgre?'on':igra.konec[k]?'ok':''}">Čaša ${k+1}${igra.konec[k]?': '+tocke(k):''}</li>`).join('');
   $('play').hidden=igra.konecIgre;$('end').hidden=!igra.konecIgre;
   statistika();
+  const d=danes();globalThis.odmerekLestvica?.(d,shramba.dnevi[d]?.tocke??null);
   if(igra.konecIgre)return konec();
   $('cat').textContent=sk.ime;
   $('goal').innerHTML=`${st(c.cilj,sk)}${sk.enota?` <small>${esc(sk.enota)}</small>`:''}`;
@@ -175,7 +176,7 @@ $('stop').addEventListener('click',()=>zakljuci());
 $('again').addEventListener('click',()=>{sporoci('');$('inp').value='';zacni(false);scrollTo(0,0)});
 $('share').addEventListener('click',async()=>{
   const vrsta=i=>'🟨'.repeat(Math.round(tocke(i)/20))+'⬜'.repeat(5-Math.round(tocke(i)/20))+' '+tocke(i)+(tocke(i)===100?' 🎯':prelito(i)?' 💦':'');
-  const text=`Odmerek št. ${stDne(igra.dan)+1}: ${skupaj()} od 300\n${[0,1,2].map(vrsta).join('\n')}\nhttp://dnevnadoza.site/odmerek.html`;
+  const text=`Odmerek št. ${stDne(igra.dan)+1}: ${skupaj()} od 300\n${[0,1,2].map(vrsta).join('\n')}\nhttp://dnevnadoza.site/odmerek`;
   if(navigator.share&&matchMedia('(pointer:coarse)').matches){
     try{await navigator.share({text});return}catch(e){if(e.name==='AbortError')return}
   }
