@@ -1,0 +1,21 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // lestvica/{dan}/rezultati/{igralec}: dan je zaporedni dan od 1. 1. 1970.
+    // Vsak brskalnik odda en rezultat na dan; oddanega ni mogoče spremeniti ali izbrisati.
+    match /lestvica/{dan}/rezultati/{igralec} {
+      allow read: if true;
+      allow create: if dan.matches('^[0-9]{5}$')
+        && math.abs(int(dan) - request.time.toMillis() / 86400000) <= 1
+        && igralec.matches('^[a-f0-9]{32}$')
+        && request.resource.data.keys().hasOnly(['ime', 'tocke'])
+        && request.resource.data.keys().hasAll(['ime', 'tocke'])
+        && request.resource.data.ime is string
+        && request.resource.data.ime.size() >= 1
+        && request.resource.data.ime.size() <= 16
+        && request.resource.data.tocke is int
+        && request.resource.data.tocke >= 0
+        && request.resource.data.tocke <= 300;
+    }
+  }
+}
