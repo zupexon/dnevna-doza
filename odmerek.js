@@ -68,7 +68,10 @@ const shrani=()=>{try{localStorage.setItem(KLJUC,JSON.stringify(shramba))}catch{
 /* ---------- stanje igre ---------- */
 let igra;
 const vsota=i=>igra.odg[i].reduce((a,x)=>a+x.v,0);
-const tocke=i=>{const v=vsota(i),c=igra.case[i].cilj;return v>c?0:Math.floor(100*v/c)};
+/* odmik od črte v celih odstotkih, navzgor ali navzdol; točke so 100 minus odmik */
+const odmik=i=>Math.ceil(100*Math.abs(vsota(i)-igra.case[i].cilj)/igra.case[i].cilj);
+const tocke=i=>Math.max(0,100-odmik(i));
+const stran=i=>odmik(i)?`${odmik(i)} % ${prelito(i)?'čez črto':'pod črto'}`:'točno do črte';
 const prelito=i=>vsota(i)>igra.case[i].cilj;
 const st=(v,sk)=>(v/10**sk.dec).toLocaleString('sl-SI',{minimumFractionDigits:sk.dec,maximumFractionDigits:sk.dec});
 const zEnoto=(v,sk)=>st(v,sk)+(sk.kratko?' '+sk.kratko:'');
@@ -117,11 +120,11 @@ function narisi(nov){
   const n=NAJVEC-o.length;
   $('left').textContent=n===1?'Še 1 odgovor':n===2?'Še 2 odgovora':n<5?`Še ${n} odgovori`:'5 odgovorov';
   $('stop').disabled=!o.length;
-  if(!o.length&&!$('msg').textContent)sporoci('Približaj se črti s petimi odgovori, a čaše ne prelij.');
+  if(!o.length&&!$('msg').textContent)sporoci('Približaj se črti s petimi odgovori, pod ali čez.');
   if(igra.konec[i]){
     const t=tocke(i);
-    $('res').innerHTML=`<div class="n">${prelito(i)?'Prelito':t+(t===100?', do črte':'')}</div>
-      <p>${prelito(i)?`Šlo je čez za ${zEnoto(vsota(i)-c.cilj,sk)}, zato ta čaša prinese 0 točk.`:t===100?'Natančneje ne gre.':`Do črte je manjkalo še ${zEnoto(c.cilj-vsota(i),sk).replace(/\.$/,"")}.`} Polna bi bila na primer takole: ${c.resitev.map(x=>`${esc(x.ime)} (${st(x.v,sk)})`).join(', ')}.</p>
+    $('res').innerHTML=`<div class="n">${odmik(i)?odmik(i)+' % '+(prelito(i)?'čez':'premalo'):'Točno!'}</div>
+      <p>${prelito(i)?`Čez črto za ${zEnoto(vsota(i)-c.cilj,sk).replace(/\.$/,'')}.`:t===100?'Natančneje ne gre.':`Pod črto za ${zEnoto(c.cilj-vsota(i),sk).replace(/\.$/,'')}.`} Točke: ${t} od 100. Polna bi bila na primer takole: ${c.resitev.map(x=>`${esc(x.ime)} (${st(x.v,sk)})`).join(', ')}.</p>
       <button type="button" id="next">${i<2?'Naslednja čaša':'Pokaži rezultat'}</button>`;
     $('next').onclick=()=>{
       if(i<2){igra.i++;$('inp').value='';sporoci('');narisi();$('inp').focus({preventScroll:true});scrollTo(0,0)}
@@ -134,7 +137,7 @@ function konec(){
   const t=skupaj();
   $('endh').textContent=igra.dnevna?`Današnji odmerek, št. ${stDne(igra.dan)+1}`:'Vaja';
   $('total').innerHTML=`${t}<small>od 300 točk</small>`;
-  $('trio').innerHTML=igra.case.map((c,i)=>`<div class="${prelito(i)?'over':''}">${steklo(i,false,false)}<p><b>${prelito(i)?'Prelito':tocke(i)}</b>${esc(c.sk.ime)}</p></div>`).join('');
+  $('trio').innerHTML=igra.case.map((c,i)=>`<div class="${prelito(i)?'over':''}">${steklo(i,false,false)}<p><b>${tocke(i)}</b>${stran(i)}<br>${esc(c.sk.ime)}</p></div>`).join('');
   $('share').hidden=!igra.dnevna;
   $('again').textContent=igra.dnevna?'Igraj za vajo':'Še ena vaja';
   $('smsg').textContent=igra.dnevna?'Nove čaše te čakajo jutri.':'Vaja se ne šteje v statistiko.';
@@ -171,7 +174,7 @@ $('form').addEventListener('submit',e=>{
 $('stop').addEventListener('click',()=>zakljuci());
 $('again').addEventListener('click',()=>{sporoci('');$('inp').value='';zacni(false);scrollTo(0,0)});
 $('share').addEventListener('click',async()=>{
-  const vrsta=i=>prelito(i)?'💦 prelito':'🟨'.repeat(Math.round(tocke(i)/20))+'⬜'.repeat(5-Math.round(tocke(i)/20))+' '+tocke(i)+(tocke(i)===100?' 🎯':'');
+  const vrsta=i=>'🟨'.repeat(Math.round(tocke(i)/20))+'⬜'.repeat(5-Math.round(tocke(i)/20))+' '+tocke(i)+(tocke(i)===100?' 🎯':prelito(i)?' 💦':'');
   const text=`Odmerek št. ${stDne(igra.dan)+1}: ${skupaj()} od 300\n${[0,1,2].map(vrsta).join('\n')}\nhttp://dnevnadoza.site/odmerek.html`;
   if(navigator.share&&matchMedia('(pointer:coarse)').matches){
     try{await navigator.share({text});return}catch(e){if(e.name==='AbortError')return}

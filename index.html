@@ -202,7 +202,7 @@ function igra(){
   let t=null;
   try{const d=new Date(),k=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;t=JSON.parse(localStorage.getItem('odmerek:v1'))?.dnevi?.[k]?.tocke??null}catch{}
   return `<section id="igra"><div class="wrap play"><div><p class="lab">Dnevna igra</p><h2>Odmerek</h2>
-  <p>${t===null?'Napolni čašo do črte, a je ne prelij. Pet odgovorov, tri čaše, vsak dan nove.':`Danes: ${+t} od 300 točk. Jutri te čakajo nove čaše, do takrat lahko igraš za vajo.`}</p>
+  <p>${t===null?'Napolni čašo čim bližje črti. Pet odgovorov, tri čaše, vsak dan nove.':`Danes: ${+t} od 300 točk. Jutri te čakajo nove čaše, do takrat lahko igraš za vajo.`}</p>
   <a class="go" href="odmerek.html">${t===null?'Igraj današnji odmerek':'Odpri igro'}</a></div>
   <svg viewBox="0 0 200 210" aria-hidden="true"><path d="M30 150h140v18a24 24 0 0 1-24 24H54a24 24 0 0 1-24-24z" fill="#ffd23f"/><path d="M30 98h140v52H30z" fill="#ff9466"/><path d="M30 66h140v32H30z" fill="#7fe3cf"/><path d="M14 14h16v154a24 24 0 0 0 24 24h92a24 24 0 0 0 24-24V14h16" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 52h140" stroke="currentColor" stroke-width="4" stroke-dasharray="9 8"/></svg></div></section>`;
 }
