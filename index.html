@@ -159,7 +159,7 @@ const dt=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
 const nice=s=>{const d=dt(s);return `${D[d.getDay()]}, ${d.getDate()}. ${M[d.getMonth()]} ${d.getFullYear()}`};
 const short=s=>{const d=dt(s);return `${d.getDate()}. ${d.getMonth()+1}. ${d.getFullYear()}`};
 const fp=f=>encodeURIComponent(String(f).replace(/ /g,'_'));
-const fig=i=>i&&i.file?`<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/${fp(i.file)}?width=1200" alt="${esc(i.caption)}" loading="lazy"><figcaption>${esc(i.caption)} <span>Foto: <a href="https://commons.wikimedia.org/wiki/File:${fp(i.file)}" target="_blank" rel="noopener">${esc(i.credit)}</a>, ${esc(i.license)}</span></figcaption></figure>`:'';
+const fig=i=>i&&i.file?`<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/${fp(i.file)}?width=1200" alt="${esc(i.caption)}" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>${esc(i.caption)} <span>Foto: <a href="https://commons.wikimedia.org/wiki/File:${fp(i.file)}" target="_blank" rel="noopener">${esc(i.credit)}</a>, ${esc(i.license)}</span></figcaption></figure>`:'';
 const paras=a=>(a||[]).map(p=>`<p>${md(p)}</p>`).join('');
 const eur=n=>Math.round(n).toLocaleString('sl-SI')+' €';
 const ini=t=>String(t).split(/\s+/).filter(w=>/^[A-ZČŠŽ]/.test(w)).map(w=>w[0]).join('').slice(0,3)||String(t).slice(0,2);
@@ -193,7 +193,7 @@ function fin(f){
   const max=Math.max(...(f.bars||[]).map(b=>b.total),1);
   return `<section id="finance" class="alt"><div class="wrap"><p class="lab">Finance</p><h2>${esc(f.title)}</h2><span class="k">${esc(f.concept)}</span>
   <div class="fin"><div class="col">${paras(f.paras)}</div>
-  ${(f.bars||[]).length||f.tip?`<aside class="bars">${(f.bars||[]).length?`<h4>100 € na mesec do 60. leta, 7 % letno</h4>
+  ${(f.bars||[]).length||f.tip?`<aside class="bars">${(f.bars||[]).length?`<h4>${esc(f.barsTitle||'100 € na mesec do 60. leta, 7 % letno')}</h4>
     ${f.bars.map(b=>`<div class="bar"><div class="t"><span>${esc(b.label)}</span><span>${eur(b.total)}</span></div><div class="track" role="img" aria-label="${esc(b.label)}: vplačano ${eur(b.paid)}, skupaj ${eur(b.total)}"><i class="p" style="width:${b.paid/max*100}%"></i><i class="g2" style="width:${(b.total-b.paid)/max*100}%"></i></div></div>`).join('')}
     <div class="leg"><span style="--c:var(--mute)">vplačano</span><span style="--c:var(--blue)">obresti</span></div>`:''}
     ${f.tip?`<p class="tip">${md(f.tip)}</p>`:''}</aside>`:''}</div></div></section>`;

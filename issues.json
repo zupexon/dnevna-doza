@@ -1,5 +1,408 @@
 [
 {
+"date": "2026-12-22",
+"headline": "Iran meri na Patriot, dron pa na Črno morje",
+"lede": "Iranska garda trdi, da je ciljala ameriško protiraketno obrambo v Kuvajtu, Rusija napada ladje v Črnem morju, Zalužni odstopa, ZN pa ostajajo brez novega šefa. Plus: zakaj si zapomniš nedokončane stvari in ali je ladja, ki ji zamenjaš vse deske, še ista ladja.",
+"world": [
+{
+"title": "Iran cilja ameriški Patriot v Kuvajtu",
+"img": {
+"file": "Flag of Iran.svg",
+"caption": "Zastava Islamske republike Iran.",
+"credit": "Wikimedia Commons",
+"license": "javna last"
+},
+"paras": [
+"Iranska revolucionarna garda (elitna vojska, ki odgovarja neposredno iranskemu verskemu voditelju) je sporočila, da je ciljala ameriški sistem **Patriot** v letalski bazi Ali Al Salem v Kuvajtu. Patriot je ameriški protiraketni sistem (radar in rakete, ki sestreljujejo prihajajoče rakete in letala), ki varuje ameriške vojake in zaveznike v Perzijskem zalivu. Iran pravi, da je šlo za odgovor, ker naj bi ameriška letala kršila iranski zračni prostor blizu pristaniškega mesta Džask. Ali je bil sistem zadet, ni znano.",
+"Da razumeš, zakaj Iran sploh strelja na ameriške baze, se moramo vrniti na 28. februar letos, ko sta ZDA in Izrael začela vojno proti Iranu. Od takrat Iran in njegovi zavezniki, kot so jemenski Huti, napadajo ameriške cilje in ladje po vsej regiji. Kuvajt je majhna, z nafto bogata država ob severnem koncu Perzijskega zaliva. ZDA imajo tam vojake že od zalivske vojne leta 1991, ko so Kuvajt osvobodile iraške okupacije, zato je za Iran naravna tarča.",
+"Vojna pa vse bolj deli tudi Ameriko. Podpredsednika JD Vancea so v Phoenixu na srečanju mladih konservativcev izžvižgali, kar kaže na razkol med republikanci po porazu na novembrskih vmesnih volitvah (volitvah za Kongres sredi predsedniškega mandata). Demokratski senator Chris Coons, ki bo januarja prevzel vodenje senatnega odbora za zunanje zadeve, pa napoveduje preiskavo, kako je Trump ZDA sploh pripeljal v vojno."
+]
+},
+{
+"title": "Droni nad Črnim morjem, Nato straži Romunijo",
+"img": {
+"file": "Flag of NATO.svg",
+"caption": "Zastava zveze Nato.",
+"credit": "Wikimedia Commons",
+"license": "javna last"
+},
+"paras": [
+"Ruski droni so v petek zadeli tri ladje v Črnem morju. Zaveznice zveze **Nato** (vojaško zavezništvo 32 držav Evrope in Severne Amerike, ki se zavezujejo, da napad na eno pomeni napad na vse) so se odzvale tako, da so v Romunijo poslale opremo za sestreljevanje in motenje dronov. Od oktobra je v napadih na ladje umrlo ali izginilo že več deset mornarjev.",
+"Črno morje je za Ukrajino življenjsko pomembno, saj po njem izvaža žito in drugo blago v svet. Ladje plujejo iz ukrajinske Odese ob romunski obali, kjer je romunsko pristanišče Konstanca, eno največjih v Evropi. Ker je Romunija članica Nata, vsak dron, ki prileti preblizu, sproža vprašanje, kdaj bi napad postal napad na zavezništvo. Zato Nato ukrepa previdno: pošilja obrambo, ne pa napadalnega orožja."
+]
+},
+{
+"title": "Zalužni odstopil, Ukrajina brez elektrike",
+"img": {
+"file": "Flag of Ukraine.svg",
+"caption": "Zastava Ukrajine.",
+"credit": "Wikimedia Commons",
+"license": "javna last"
+},
+"paras": [
+"Valerij **Zalužni**, nekdanji poveljnik ukrajinske vojske, je odstopil kot veleposlanik v Londonu. Odstop naj bi bil posledica sporov s predsednikom Volodimirjem Zelenskim. Zalužni je vodil vojsko v prvih letih ruske invazije in bil izjemno priljubljen, a ga je Zelenski februarja 2024 zamenjal in poslal v diplomacijo, kar so mnogi razumeli kot način, da ga odmakne iz domače politike.",
+"Zdaj, ko je prost, mnogi v njem vidijo najresnejšega tekmeca Zelenskega na prihodnjih predsedniških volitvah, ki bodo verjetno šele po koncu vojne. Medtem ruski napadi spet puščajo brez elektrike regiji Sumi in Ternopil. Rusija že četrto zimo zapored napada ukrajinsko energetsko omrežje, Zelenski pa poziva k večjemu uvozu elektrike iz Evrope."
+]
+},
+{
+"title": "Svet brez novega šefa ZN",
+"img": {
+"file": "Flag of the United Nations.svg",
+"caption": "Zastava Združenih narodov.",
+"credit": "Wikimedia Commons",
+"license": "javna last"
+},
+"paras": [
+"Varnostni svet ZN (najmočnejši organ Združenih narodov s 15 članicami, od katerih jih ima pet, ZDA, Rusija, Kitajska, Francija in Britanija, pravico veta) se ni mogel dogovoriti, kdo bo novi **generalni sekretar** ZN. Zato je predlagal, da organizacijo dva meseca začasno vodi visok uslužbenec ZN.",
+"Mandat sedanjega generalnega sekretarja Antónia Guterresa se izteče 31. decembra. Generalnega sekretarja izvoli generalna skupščina, a le na predlog varnostnega sveta, kjer lahko vsaka od petih velesil kandidata blokira. V času, ko so odnosi med ZDA, Rusijo in Kitajsko najslabši po hladni vojni, je soglasje skoraj nemogoče. Dolgo se je tudi govorilo, da bi bila po neformalnem kroženju na vrsti Latinska Amerika in da bi ZN prvič vodila ženska."
+]
+},
+{
+"title": "Haftar preda vojsko sinu",
+"img": {
+"file": "Flag of Libya.svg",
+"caption": "Zastava Libije.",
+"credit": "Wikimedia Commons",
+"license": "javna last"
+},
+"paras": [
+"V Libiji je 83-letni general **Halifa Haftar** poveljstvo nad svojimi silami na vzhodu države predal najmlajšemu sinu Sadamu. Gre za nekakšno dinastično nasledstvo, kot ga poznamo iz monarhij.",
+"Libija je razdeljena od leta 2011, ko je ob arabski pomladi (valu uporov v arabskem svetu) padel dolgoletni diktator Moamer Gadafi. Na zahodu, v Tripoliju, je mednarodno priznana vlada, vzhod in velik del naftnih polj pa nadzoruje Haftar s svojo vojsko. Predaja oblasti sinu pomeni, da se razkol verjetno ne bo kmalu končal."
+]
+}
+],
+"quiz": [
+{
+"q": "Kaj je Patriot?",
+"o": [
+"Ameriški tank",
+"Protiraketni obrambni sistem",
+"Iranski dron",
+"Letalonosilka"
+],
+"a": 1,
+"why": "Patriot je ameriški sistem, ki sestreljuje prihajajoče rakete in letala."
+},
+{
+"q": "V kateri državi je letalska baza Ali Al Salem?",
+"o": [
+"Katar",
+"Irak",
+"Kuvajt",
+"Bahrajn"
+],
+"a": 2,
+"why": "Baza je v Kuvajtu, kjer so ameriški vojaki od zalivske vojne 1991."
+},
+{
+"q": "Kam je Nato poslal opremo proti dronom?",
+"o": [
+"V Bolgarijo",
+"V Romunijo",
+"V Moldavijo",
+"V Turčijo"
+],
+"a": 1,
+"why": "Romunija je članica Nata ob Črnem morju, kjer ruski droni napadajo ladje."
+},
+{
+"q": "Kdo izvoli generalnega sekretarja ZN?",
+"o": [
+"Varnostni svet sam",
+"Generalna skupščina na predlog varnostnega sveta",
+"Pet stalnih članic",
+"Mednarodno sodišče"
+],
+"a": 1,
+"why": "Varnostni svet predlaga, generalna skupščina izvoli."
+},
+{
+"q": "Komu je Halifa Haftar predal poveljstvo?",
+"o": [
+"Najmlajšemu sinu",
+"Libijski vladi v Tripoliju",
+"Mirovnikom ZN",
+"Najstarejši hčeri"
+],
+"a": 0,
+"why": "Poveljstvo je prevzel njegov najmlajši sin Sadam."
+}
+],
+"facts": [
+{
+"title": "Vombati delajo kockaste iztrebke.",
+"text": "Avstralski vombat je edina znana žival, ki izloča kocke. Raziskovalci so ugotovili, da so stene zadnjega dela njegovega črevesa različno prožne: trši in mehkejši pasovi med potovanjem stiskajo vsebino in ji oblikujejo robove. Kocke se ne kotalijo, kar mu pride prav, ker z njimi označuje ozemlje na skalah."
+},
+{
+"title": "Na Veneri je dan daljši od leta.",
+"text": "Venera se okoli svoje osi zavrti v 243 zemeljskih dneh, okoli Sonca pa obkroži v 225. Vrti se tudi v obratni smeri kot večina planetov, zato bi tam Sonce vzhajalo na zahodu. Znanstveniki menijo, da jo je v daljni preteklosti morda obrnil velik trk ali plimovanje njene goste atmosfere."
+},
+{
+"title": "Žirafa ima toliko vratnih vretenc kot ti.",
+"text": "Skoraj vsi sesalci, od miši do žirafe, imajo sedem vratnih vretenc. Pri žirafi je vsako vretence le izjemno dolgo, tudi do 25 cm. Število je tako stalno, ker so geni, ki ga določajo, povezani z razvojem drugih organov, zato so spremembe pogosto usodne."
+},
+{
+"title": "Škotska narodna žival je samorog.",
+"text": "Samorog je simbol Škotske že od 12. stoletja in stoji tudi na kraljevem grbu. V legendah je veljal za čisto, ponosno in neukrotljivo bitje, ki ga ni mogoče ujeti, kar se je Škotom zdelo primerno za narod, ki je stoletja branil svojo neodvisnost."
+},
+{
+"title": "Najkrajša vojna v zgodovini je trajala manj kot uro.",
+"text": "Leta 1896 sta se spopadla Britanija in Zanzibar (otok ob vzhodni Afriki). Ko se je na prestol povzpel sultan, ki ga Britanci niso hoteli, so njihove ladje obstreljevale palačo. Po približno 38 do 45 minutah je bilo konec. Tako kratka je bila, ker britanska mornarica tedaj ni imela tekmeca."
+}
+],
+"onthisday": {
+"year": 1989,
+"title": "Dan, ko je Ceaușescu zbežal s strehe",
+"img": {
+"file": "Flag of Romania.svg",
+"caption": "Zastava Romunije. Leta 1989 so protestniki iz nje izrezali komunistični grb in jo nosili z luknjo na sredini.",
+"credit": "Wikimedia Commons",
+"license": "javna last"
+},
+"paras": [
+"Na današnji dan leta 1989 se je v Bukarešti končala vladavina **Nicolaeja Ceaușescuja**, komunističnega diktatorja, ki je Romunijo vodil 24 let. Država je bila tedaj ena najrevnejših in najbolj zatiranih v Evropi: ljudje so čakali v vrstah za kruh, stanovanja so bila pozimi brez ogrevanja, tajna policija Securitate pa je nadzorovala skoraj vse.",
+"Upor se je začel 16. decembra v Temišvaru, ko so ljudje branili madžarskega duhovnika pred izselitvijo. Oblasti so na protestnike streljale. Ceaușescu je 21. decembra v Bukarešti sklical velik shod, da bi pokazal podporo, a je množica začela žvižgati. Posnetek njegovega zmedenega obraza na balkonu, ki ga je v živo prenašala televizija, je postal simbol konca.",
+"Naslednje jutro, 22. decembra, so protestniki vdrli v sedež partije. Ceaușescu in žena Elena sta s helikopterjem zbežala s strehe stavbe, a so ju kmalu ujeli. Po hitrem in nepoštenem sojenju so ju 25. decembra ustrelili. Revolucija je terjala več kot tisoč življenj in je bila edina v vzhodni Evropi tistega leta, ki se je končala s krvjo."
+]
+},
+"psych": {
+"title": "Zakaj ti nedokončana stvar ne da miru",
+"concept": "Učinek Zeigarnikove",
+"paras": [
+"V dvajsetih letih prejšnjega stoletja je litovska psihologinja **Bluma Zeigarnik** sedela v dunajski kavarni s svojim profesorjem Kurtom Lewinom. Opazila je nekaj nenavadnega: natakar si je brez zapiskov zapomnil zapletena naročila vseh miz, dokler niso bila plačana. Ko je vprašala za naročilo mize, ki je že odšla, se ga ni več spomnil.",
+"Zeigarnikova je to preverila v laboratoriju. Udeležencem je dala več preprostih nalog, kot so sestavljanke in računi, nekatere pa je prekinila, preden so jih končali. Kasneje so se nedokončanih nalog spomnili približno dvakrat bolje kot dokončanih. Pojav danes imenujemo **učinek Zeigarnikove** (nagnjenost, da si bolje zapomnimo in pogosteje mislimo na nedokončane stvari).",
+"Razlaga je, da nedokončana naloga v glavi pusti nekakšno napetost, ki jo um hoče razrešiti, zato jo drži v ospredju. Kasnejše raziskave so pokazale, da učinek ni vedno močan, a ga dobro poznajo scenaristi: zato se epizode serij končajo napeto, ravno ko bi radi izvedeli, kaj bo.",
+"Za vsakdan to pomeni dvoje. Če odlašaš, začni s petimi minutami: ko nekaj načneš, te bo nedokončanost sama vlekla nazaj. In če ti nedokončane stvari ne dajo spati, jih zapiši na seznam z naslednjim korakom. Raziskave kažejo, da že načrt, kdaj in kako boš nekaj dokončal, umiri to napetost."
+]
+},
+"philo": {
+"title": "Ali si še vedno ti, če se zamenja vse?",
+"concept": "Tezejeva ladja",
+"paras": [
+"Grški pisec Plutarh je pred skoraj dva tisoč leti zapisal zgodbo o ladji junaka **Tezeja**, ki so jo Atenci hranili v pristanišču v njegov spomin. Ko je kakšna deska strohnela, so jo zamenjali z novo. Čez leta ni bilo na ladji niti ene prvotne deske več. Filozofi so se začeli prepirati: je to še vedno Tezejeva ladja?",
+"Angleški filozof Thomas Hobbes je uganko še zaostril. Recimo, da bi nekdo vse stare deske shranil in iz njih znova sestavil ladjo. Zdaj imamo dve ladji. Katera je prava Tezejeva: tista, ki je ves čas plula iz pristanišča, ali tista iz originalnih desk?",
+"Uganka ni le igra z lesom. Celice v tvojem telesu se ves čas obnavljajo, mnenja se spreminjajo, spomini bledijo. Ali si isti človek kot pri petih letih? Nekateri filozofi pravijo, da istovetnost določa snov, drugi, da oblika in naloga, tretji, da neprekinjena zgodba, ki povezuje vse spremembe. Za ljudi je John Locke trdil, da nas skupaj drži spomin.",
+"Isto vprašanje se pojavlja tudi v vsakdanu. Je bend še isti bend, če zamenja vse člane? Je klub še isti klub, ko ni več nobenega igralca iz zlate generacije? Ljudje se o tem prepirajo, ne da bi vedeli, da ponavljajo dva tisoč let staro filozofsko vprašanje."
+],
+"question": "Če bi te teleportirali tako, da te razstavijo na atome in na drugem koncu sestavijo iz novih, bi bil to še vedno ti?"
+},
+"finance": {
+"title": "Zakaj denar na računu počasi izginja",
+"concept": "Inflacija",
+"paras": [
+"**Inflacija** (splošna rast cen skozi čas) pomeni, da lahko s 100 evri čez nekaj let kupiš manj kot danes. Številka na računu ostane enaka, a njena kupna moč (koliko stvari dejansko kupiš) se zmanjšuje.",
+"Evropska centralna banka si prizadeva, da bi bila inflacija v evrskem območju okoli 2 % na leto. Zdi se malo, a se sešteva podobno kot obresti, le v tvojo škodo. Pri 2 % inflaciji ima 1.000 € čez deset let kupno moč le okoli 820 € današnjih, čez 20 let pa okoli 670 €. Leta 2022, ko je inflacija v Sloveniji presegla 10 %, je denar izgubljal vrednost petkrat hitreje.",
+"Zato varčevanje na navadnem računu brez obresti dolgoročno ni varno, čeprav se zdi. Varno je le v smislu, da evrov ne izgubiš, izgubiš pa tisto, kar si z njimi lahko privoščiš. Denar za nujne primere je še vedno pametno imeti pri roki, preostanek pa ljudje vlagajo tako, da bi donos vsaj premagal inflacijo.",
+"Inflacija ima tudi drugo plat: kdor ima dolg s fiksno obrestno mero, na primer stanovanjski kredit, ga z leti v resnici odplačuje z vedno manj vrednim denarjem."
+],
+"barsTitle": "Kupna moč 1.000 € pri 2 % inflaciji",
+"bars": [
+{
+"label": "Čez 10 let",
+"paid": 820,
+"total": 1000
+},
+{
+"label": "Čez 20 let",
+"paid": 670,
+"total": 1000
+}
+],
+"tip": "Ko primerjaš varčevalne račune, vedno odštej inflacijo. Če banka da 1 % obresti, inflacija pa je 2 %, je tvoj realni donos minus 1 %."
+},
+"hack": {
+"title": "10 minut hoje po obroku",
+"area": "Zdravje in energija",
+"paras": [
+"Po obroku, še posebej bogatem z ogljikovimi hidrati (kruh, testenine, sladkarije), se ti v krvi dvigne sladkor. Telo ga hitro spravlja v celice, kar lahko povzroči tisto znano zaspanost po kosilu.",
+"Mišice so največji porabnik sladkorja v telesu. Ko po jedi hodiš, ga začnejo porabljati neposredno iz krvi, zato je skok manjši. Raziskave kažejo, da že dve do pet minut lahke hoje po obroku opazno zniža sladkor v krvi, deset do petnajst minut pa še bolj. Hitrost ni pomembna, gre za navaden sprehod.",
+"**Kako:** po kosilu ali večerji ne sedi takoj na kavč ali za računalnik, ampak pojdi na kratek sprehod okoli bloka, pomij posodo stoje ali se med telefonskim klicem sprehajaj po stanovanju. Začni z enim obrokom na dan. Bonus: lažje prebaviš in zvečer bolje spiš."
+]
+},
+"sport": [
+"Lakersi imajo pred božičem razmerje 22 zmag in 6 porazov. Proti Denverju je Jake LaRavia v zadnjih minutah izenačil s trojko in nato 15 sekund pred koncem ukradel žogo Jamalu Murrayju za zmago.",
+"**Luka Dončić** je prek fundacije Novaka Đokovića doniral denar žrtvam eksplozije v tovarni Prva Iskra v Bariču v Srbiji (12. decembra). Ameriške obveščevalne službe po poročanju New York Timesa sumijo, da je za eksplozijami stala ruska vojaška obveščevalna služba GRU.",
+"Indiana bo proti Lakersom brez zvezdnika Tyreseja Haliburtona, ki ima poškodovano zadnjo stegensko mišico.",
+"Ameriški senat je z 71 glasovi proti 27 sprejel zakon o univerzitetnem športu, ki ureja plačila športnikov, prestope in pravico do igranja. Zdaj ga mora podpisati še Trump."
+],
+"games": [
+{
+"team": "Liverpool",
+"sport": "nogomet",
+"color": "#c8102e",
+"items": [
+{
+"date": "2026-12-26",
+"time": "18:30",
+"opp": "Hull City",
+"home": false,
+"comp": "Premier League"
+},
+{
+"date": "2026-12-30",
+"time": "21:15",
+"opp": "Aston Villa",
+"home": false,
+"comp": "Premier League"
+},
+{
+"date": "2027-01-02",
+"time": null,
+"opp": "Coventry City",
+"home": true,
+"comp": "Premier League"
+}
+]
+},
+{
+"team": "Barcelona",
+"sport": "nogomet",
+"color": "#a50044",
+"items": [
+{
+"date": "2027-01-02",
+"time": null,
+"opp": "Espanyol",
+"home": true,
+"comp": "La Liga"
+},
+{
+"date": "2027-01-10",
+"time": null,
+"opp": "Osasuna",
+"home": true,
+"comp": "La Liga"
+}
+],
+"note": "Do 2. januarja ima Barça božični premor."
+},
+{
+"team": "LA Lakers",
+"sport": "košarka",
+"color": "#552583",
+"items": [
+{
+"date": "2026-12-24",
+"time": "04:00",
+"opp": "Denver Nuggets",
+"home": true,
+"comp": "NBA"
+},
+{
+"date": "2026-12-25",
+"time": "23:00",
+"opp": "Philadelphia 76ers",
+"home": true,
+"comp": "NBA, božična tekma"
+},
+{
+"date": "2026-12-28",
+"time": "03:00",
+"opp": "Memphis Grizzlies",
+"home": true,
+"comp": "NBA"
+},
+{
+"date": "2026-12-30",
+"time": "04:30",
+"opp": "Houston Rockets",
+"home": true,
+"comp": "NBA"
+}
+]
+},
+{
+"team": "San Antonio Spurs",
+"sport": "košarka",
+"color": "#8a8d8f",
+"items": [
+{
+"date": "2026-12-24",
+"time": "01:30",
+"opp": "Brooklyn Nets",
+"home": false,
+"comp": "NBA"
+},
+{
+"date": "2026-12-25",
+"time": "18:00",
+"opp": "New York Knicks",
+"home": false,
+"comp": "NBA, božična tekma"
+},
+{
+"date": "2026-12-28",
+"time": "02:00",
+"opp": "Atlanta Hawks",
+"home": true,
+"comp": "NBA"
+},
+{
+"date": "2026-12-30",
+"time": "02:00",
+"opp": "Memphis Grizzlies",
+"home": false,
+"comp": "NBA"
+}
+]
+},
+{
+"team": "Cedevita Olimpija",
+"sport": "košarka",
+"color": "#00843d",
+"items": [
+{
+"date": "2026-12-23",
+"time": "20:00",
+"opp": "Le Mans Sarthe",
+"home": false,
+"comp": "EuroCup"
+}
+]
+},
+{
+"team": "NK Olimpija",
+"sport": "nogomet",
+"color": "#00a650",
+"items": [
+{
+"date": "2027-01-31",
+"time": "14:00",
+"opp": "Bravo",
+"home": true,
+"comp": "Prva liga"
+}
+],
+"note": "Prva liga je na zimskem premoru."
+}
+],
+"word": {
+"word": "petrikor",
+"pron": "pe-tri-KOR",
+"origin": "Iz grškega *petra* (kamen) in *ichor* (tekočina, ki naj bi tekla po žilah bogov). Izraz sta leta 1964 skovala avstralska raziskovalca Isabel Bear in Richard Thomas.",
+"meaning": "Prijeten zemeljski vonj, ki se dvigne, ko po dolgem suhem obdobju začne deževati. Za vonj so krive rastlinska olja v tleh in snov geosmin, ki jo izločajo bakterije. Človeški nos jo zazna že v izjemno majhnih količinah.",
+"example": "„Odpri okno, zunaj diši po petrikorju, končno dežuje.“"
+},
+"sources": [
+{
+"label": "Reuters World News Summary, 22. 12.",
+"url": "https://www.devdiscourse.com/article/international/4024227-reuters-world-news-summary"
+},
+{
+"label": "Reuters World News Summary, 20. 12.",
+"url": "https://www.devdiscourse.com/article/international/4023665-reuters-world-news-summary"
+},
+{
+"label": "Lakers novice, 21. 12. (Bolavip)",
+"url": "https://bolavip.com/en/nba/los-angeles-lakers-news-and-rumors-today-december-21-2026"
+},
+{
+"label": "AA Morning Briefing, 21. 12.",
+"url": "https://www.usmuslims.com/morning-briefing-dec-21-2026-388461h.htm"
+}
+]
+},
+{
 "date": "2026-12-21",
 "headline": "Dve ožini, od katerih je odvisna polovica sveta",
 "lede": "Huti napadajo savdska pristanišča, v Hormuški ožini gorijo tankerji, Izrael ima novega premiera, Kongres pa se je uprl Trumpu. Plus: zakaj si lažemo, da je grozdje kislo, in kako veš, da nisi v Platonovi votlini.",
