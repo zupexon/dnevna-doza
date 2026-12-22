@@ -1,7 +1,7 @@
 /* Dnevna lestvica igre Odmerek v Cloud Firestore. Pravila dostopa so v firestore.rules.
    PROJEKT je ID projekta Firebase (ni skrivnost). Dokler je prazen, je lestvica skrita. */
 {
-const PROJEKT='';
+const PROJEKT='odmerek';
 const NASLOV=globalThis.ODMEREK_BAZA||'https://firestore.googleapis.com';
 const $=id=>document.getElementById(id);
 const pot=`${NASLOV}/v1/projects/${PROJEKT||globalThis.ODMEREK_PROJEKT}/databases/(default)/documents/lestvica/`;
