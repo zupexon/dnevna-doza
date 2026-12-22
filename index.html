@@ -70,6 +70,15 @@ figcaption span{display:block;font-size:13px}
 .why{margin:10px 0 0;font-size:16px;opacity:.9}
 .score{font:800 22px Archivo,sans-serif;margin-top:8px;color:var(--sun);min-height:1.4em}
 
+.play{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,5vw,64px);align-items:center}
+.play p:not(.lab){margin:0 0 20px;font-size:19px;max-width:52ch}
+.play h2{margin-bottom:14px}
+.go{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:12px;background:var(--band);color:#fff;font:700 17px Archivo,sans-serif;text-decoration:none}
+.go:hover{background:var(--deep)}
+.go:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.play svg{width:100%;max-width:240px;height:auto;justify-self:center;color:var(--ink)}
+.toc a.hot{background:var(--sun);color:#121527;border-color:var(--sun)}
+
 .facts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
 .facts li{background:var(--card);border-radius:16px;padding:22px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;align-content:start}
 .facts .n{grid-row:span 2;font:900 46px/1 Archivo,sans-serif;font-stretch:125%;color:var(--blue)}
@@ -122,7 +131,7 @@ figcaption span{display:block;font-size:13px}
 #arhiv a b{display:block;font:700 14px Archivo,sans-serif;color:var(--blue)}
 #arhiv a.on{outline:2px solid var(--blue)}
 footer{padding-block:28px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
-@media(max-width:820px){.hero,.two,.fin{grid-template-columns:minmax(0,1fr)}#sun{max-width:420px}.bars{position:static}}
+@media(max-width:820px){.hero,.two,.fin,.play{grid-template-columns:minmax(0,1fr)}#sun{max-width:420px}.bars{position:static}}
 @media(prefers-reduced-motion:no-preference){#sun .ray{transform-origin:200px var(--py);animation:spin 80s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}}
 </style>
 </head>
@@ -188,6 +197,16 @@ function quiz(q){
   <div class="score" id="score" aria-live="polite"></div></div></div></section>`;
 }
 
+/* Dnevna igra je na svoji strani (odmerek.html) in ni odvisna od issues.json. */
+function igra(){
+  let t=null;
+  try{const d=new Date(),k=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;t=JSON.parse(localStorage.getItem('odmerek:v1'))?.dnevi?.[k]?.tocke??null}catch{}
+  return `<section id="igra"><div class="wrap play"><div><p class="lab">Dnevna igra</p><h2>Odmerek</h2>
+  <p>${t===null?'Napolni čašo čim bližje črti. Pet odgovorov, tri čaše, vsak dan nove.':`Danes: ${+t} od 300 točk. Jutri te čakajo nove čaše, do takrat lahko igraš za vajo.`}</p>
+  <a class="go" href="odmerek.html">${t===null?'Igraj današnji odmerek':'Odpri igro'}</a></div>
+  <svg viewBox="0 0 200 210" aria-hidden="true"><path d="M30 150h140v18a24 24 0 0 1-24 24H54a24 24 0 0 1-24-24z" fill="#ffd23f"/><path d="M30 98h140v52H30z" fill="#ff9466"/><path d="M30 66h140v32H30z" fill="#7fe3cf"/><path d="M14 14h16v154a24 24 0 0 0 24 24h92a24 24 0 0 0 24-24V14h16" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 52h140" stroke="currentColor" stroke-width="4" stroke-dasharray="9 8"/></svg></div></section>`;
+}
+
 function fin(f){
   if(!f)return'';
   const max=Math.max(...(f.bars||[]).map(b=>b.total),1);
@@ -206,7 +225,7 @@ function games(g){
   ${t.note?`<p class="note">${esc(t.note)}</p>`:''}</div>`).join('')}</div>`;
 }
 
-const SECT=[['svet','Svet'],['kviz','Kviz'],['zanimivosti','Zanimivosti'],['nadanasnjidan','Na današnji dan'],['psihologija','Psihologija'],['filozofija','Filozofija'],['finance','Finance'],['trik','Življenjski trik'],['sport','Šport'],['beseda','Beseda dneva'],['arhiv','Arhiv']];
+const SECT=[['svet','Svet'],['kviz','Kviz'],['igra','Igra'],['zanimivosti','Zanimivosti'],['nadanasnjidan','Na današnji dan'],['psihologija','Psihologija'],['filozofija','Filozofija'],['finance','Finance'],['trik','Življenjski trik'],['sport','Šport'],['beseda','Beseda dneva'],['arhiv','Arhiv']];
 
 function render(i){
   const x=issues[i];if(!x)return;
@@ -219,6 +238,7 @@ function render(i){
   <section id="svet"><div class="wrap"><p class="lab">Kaj se dogaja v svetu</p><h2>${esc(x.headline)}</h2><div class="col">
     ${(x.world||[]).map(w=>`<div class="story"><h3>${esc(w.title)}</h3>${fig(w.img)}${paras(w.paras)}</div>`).join('')}</div></div></section>
   ${quiz(x.quiz)}
+  ${igra()}
   <section id="zanimivosti" class="alt"><div class="wrap"><p class="lab">Pet zanimivosti</p><h2>In zakaj je tako</h2><ol class="facts">
     ${(x.facts||[]).map((f,k)=>`<li><span class="n">${k+1}</span><b>${md(f.title)}</b><p>${md(f.text)}</p></li>`).join('')}</ol></div></section>
   ${x.onthisday?`<section id="nadanasnjidan"><div class="wrap"><p class="lab">Na današnji dan</p><h2>${esc(x.onthisday.year)}: ${esc(x.onthisday.title)}</h2><div class="col">${fig(x.onthisday.img)}${paras(x.onthisday.paras)}</div></div></section>`:''}
@@ -233,7 +253,7 @@ function render(i){
   <section id="viri"><div class="wrap"><p class="lab">Viri</p><ul class="src">${(x.sources||[]).map(s=>/^https?:/.test(s.url)?`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a></li>`:'').join('')}</ul></div></section>`;
   const have=SECT.filter(([id])=>document.getElementById(id));
   $('nav').innerHTML=have.map(([id,t])=>`<a href="#${id}">${t}</a>`).join('');
-  $('toc').innerHTML=have.filter(([id])=>id!=='arhiv').map(([id,t])=>`<li><a href="#${id}">${t}</a></li>`).join('');
+  $('toc').innerHTML=have.filter(([id])=>id!=='arhiv').map(([id,t])=>`<li><a href="#${id}"${id==='igra'?' class="hot"':''}>${t}</a></li>`).join('');
   $('pick').value=String(i);
   document.querySelectorAll('#list a').forEach((a,k)=>a.classList.toggle('on',k===i));
   spy();
