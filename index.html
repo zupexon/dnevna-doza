@@ -26,6 +26,10 @@ header{background:var(--band);color:#fff;background-image:radial-gradient(circle
 .wm{font-weight:900;font-stretch:125%;font-size:clamp(28px,6vw,50px);line-height:1;letter-spacing:-.01em}
 .wm span{color:var(--sun)}
 select{font:500 16px Archivo,sans-serif;background:#ffffff1f;color:#fff;border:1px solid #ffffff66;border-radius:8px;padding:8px 12px;min-height:44px}
+.act{display:flex;gap:10px;align-items:center}
+.play-top{display:inline-flex;flex:none;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;background:var(--sun);color:#121527;font:700 16px Archivo,sans-serif;text-decoration:none;white-space:nowrap}
+.play-top:hover{background:#fff}
+.play-top:focus-visible{outline:3px solid #fff;outline-offset:3px}
 select option{color:#121527}
 .hero{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(16px,4vw,56px);align-items:center;padding-block:clamp(24px,5vw,56px)}
 .date{font-weight:600;font-size:16px;opacity:.85;margin:0 0 10px}
@@ -140,7 +144,7 @@ footer{padding-block:28px;color:var(--mute);font-size:14px;border-top:1px solid 
 <header>
   <div class="wrap top">
     <div class="wm">Dnevna <span>doza</span></div>
-    <select id="pick" aria-label="Izberi številko"></select>
+    <div class="act"><a class="play-top" href="odmerek.html">Igraj Odmerek</a><select id="pick" aria-label="Izberi številko"></select></div>
   </div>
   <div class="wrap hero">
     <div>

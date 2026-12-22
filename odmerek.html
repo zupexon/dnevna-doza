@@ -17,9 +17,9 @@ h1,h2,button,input,.f{font-family:Archivo,system-ui,sans-serif}
 .wrap{max-width:1080px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
 .stage{background:var(--band);color:#fff;padding-bottom:clamp(28px,5vw,56px)}
 .top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:14px}
-.top a{color:#fff;font:600 15px Archivo,sans-serif;text-decoration:none;min-height:44px;display:flex;align-items:center}
-.top a:hover{text-decoration:underline}
-h1{font-weight:900;font-stretch:125%;font-size:clamp(26px,5vw,40px);line-height:1;margin:0}
+.top a{flex:none;color:#fff;font:600 15px Archivo,sans-serif;text-decoration:none;min-height:44px;display:flex;align-items:center;gap:6px;padding:0 16px 0 10px;border:2px solid #fff;border-radius:10px;white-space:nowrap}
+.top a:hover{background:#fff;color:var(--band)}
+h1{font-weight:900;font-stretch:125%;font-size:clamp(20px,6.6vw,40px);line-height:1;margin:0}
 .steps{display:flex;gap:8px;margin:0 0 18px;padding:0;list-style:none}
 .steps li{flex:1;border-top:4px solid #ffffff40;padding-top:6px;font:600 14px/1.3 Archivo,sans-serif;color:#ffffffc9}
 .steps li.on{border-color:var(--sun);color:#fff}
@@ -114,7 +114,7 @@ button:disabled{opacity:.45;cursor:default}
 </head>
 <body>
 <div class="stage"><div class="wrap">
-  <div class="top"><h1>Odmerek</h1><a href="./">Nazaj na Dnevno dozo</a></div>
+  <div class="top"><h1>Odmerek</h1><a href="./"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M12 4l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Dnevna doza</a></div>
   <ol class="steps" id="steps"></ol>
   <main>
     <div class="play" id="play">
