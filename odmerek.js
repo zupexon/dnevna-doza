@@ -6,8 +6,7 @@ const NAJVEC=5,VRH=1.18,KLJUC='odmerek:v1',PRVI=Date.UTC(2026,11,22);
 const BARVE=['#ffd23f','#ff9466','#7fe3cf','#ff9ecb','#c9bcff'];
 
 /* ---------- dan in uganke ---------- */
-const dva=n=>String(n).padStart(2,'0');
-const danes=()=>{const d=new Date();return `${d.getFullYear()}-${dva(d.getMonth()+1)}-${dva(d.getDate())}`};
+const {danes,zamenjava,zapis}=odmerekDan;
 const stDne=k=>{const [y,m,d]=k.split('-').map(Number);return Math.round((Date.UTC(y,m-1,d)-PRVI)/864e5)};
 const nakljucno=seme=>{let a=seme>>>0;return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}};
 const mod=(a,n)=>(a%n+n)%n;
@@ -23,7 +22,7 @@ function casa(sk,rnd){
   }
 }
 function dnevne(dan){
-  const n=stDne(dan),r=nakljucno(n*7919+104729);
+  const z=zamenjava(dan),r=nakljucno(stDne(dan)*7919+104729+z*65537),n=stDne(dan)+z*8;
   return [SVET[mod(n,SVET.length)],DOMA[mod(n,DOMA.length)],MIX[mod(n,MIX.length)]].map(s=>casa(s,r));
 }
 function vaja(){
@@ -79,7 +78,7 @@ const zEnoto=(v,sk)=>st(v,sk)+(sk.kratko?' '+sk.kratko:'');
 function zacni(dnevna){
   const dan=danes();
   igra={dnevna,dan,case:dnevna?dnevne(dan):vaja(),odg:[[],[],[]],konec:[false,false,false],i:0,konecIgre:false};
-  const s=dnevna&&shramba.dnevi[dan];
+  const s=dnevna&&zapis(shramba,dan);
   if(s){
     igra.odg=igra.case.map((c,i)=>(s.odg?.[i]||[]).map(ime=>c.sk.s.find(x=>x.ime===ime)).filter(Boolean));
     igra.konec=igra.konec.map((_,i)=>!!s.konec?.[i]);
@@ -91,7 +90,7 @@ function zacni(dnevna){
 function zapisi(){
   if(!igra.dnevna)return;
   const vse=igra.konec.every(Boolean);
-  shramba.dnevi[igra.dan]={odg:igra.odg.map(a=>a.map(x=>x.ime)),konec:igra.konec,tocke:vse?[0,1,2].reduce((a,i)=>a+tocke(i),0):null};
+  shramba.dnevi[igra.dan]={odg:igra.odg.map(a=>a.map(x=>x.ime)),konec:igra.konec,tocke:vse?[0,1,2].reduce((a,i)=>a+tocke(i),0):null,z:zamenjava(igra.dan)};
   shrani();
 }
 
@@ -109,7 +108,7 @@ function narisi(nov){
   $('steps').innerHTML=igra.case.map((_,k)=>`<li class="${k===i&&!igra.konecIgre?'on':igra.konec[k]?'ok':''}">Čaša ${k+1}${igra.konec[k]?': '+tocke(k):''}</li>`).join('');
   $('play').hidden=igra.konecIgre;$('end').hidden=!igra.konecIgre;
   statistika();
-  const d=danes();globalThis.odmerekLestvica?.(d,shramba.dnevi[d]?.tocke??null);
+  const d=danes();globalThis.odmerekLestvica?.(d,zapis(shramba,d)?.tocke??null);
   if(igra.konecIgre)return konec();
   $('cat').textContent=sk.ime;
   $('goal').innerHTML=`${st(c.cilj,sk)}${sk.enota?` <small>${esc(sk.enota)}</small>`:''}`;
@@ -141,7 +140,7 @@ function konec(){
   $('trio').innerHTML=igra.case.map((c,i)=>`<div class="${prelito(i)?'over':''}">${steklo(i,false,false)}<p><b>${tocke(i)}</b>${stran(i)}<br>${esc(c.sk.ime)}</p></div>`).join('');
   $('share').hidden=!igra.dnevna;
   $('again').textContent=igra.dnevna?'Igraj za vajo':'Še ena vaja';
-  $('smsg').textContent=igra.dnevna?'Nove čaše te čakajo jutri.':'Vaja se ne šteje v statistiko.';
+  $('smsg').textContent=igra.dnevna?'Nove čaše pridejo zjutraj ob 7.50.':'Vaja se ne šteje v statistiko.';
 }
 function statistika(){
   const d=Object.entries(shramba.dnevi).filter(([,x])=>typeof x.tocke==='number').map(([k,x])=>[stDne(k),x.tocke]).sort((a,b)=>b[0]-a[0]);
@@ -186,7 +185,7 @@ $('share').addEventListener('click',async()=>{
     $('smsg').textContent='Rezultat je kopiran.';
   }catch{$('smsg').textContent='Kopiranje ni uspelo.'}
 });
-/* stran, odprta čez polnoč, dobi nove čaše */
+/* stran, odprta čez jutranjo menjavo, dobi nove čaše */
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&igra.dnevna&&igra.dan!==danes())zacni(true)});
 zacni(true);
 }
