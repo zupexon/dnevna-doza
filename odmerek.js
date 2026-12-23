@@ -1,7 +1,7 @@
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const {SVET,DOMA,MIX}=ODMEREK;
+const {SVET,DOMA,MIX,KRAJI,NARAVA,ZABAVA}=ODMEREK;
 const NAJVEC=5,VRH=1.18,KLJUC='odmerek:v1',PRVI=Date.UTC(2026,11,22);
 const BARVE=['#ffd23f','#ff9466','#7fe3cf','#ff9ecb','#c9bcff'];
 
@@ -21,18 +21,25 @@ function casa(sk,rnd){
     if(i>300||(cilj>=(sk.min||0)&&max<cilj*.8))return {sk,cilj,resitev:r};
   }
 }
+const NOVO='2026-12-24';
 function dnevne(dan){
   const z=zamenjava(dan),r=nakljucno(stDne(dan)*7919+104729+z*65537),n=stDne(dan)+z*8;
+  /* od 24. 12. 2026 novi razpored: geografija (vsak tretji dan KRAJI), narava, zabava */
+  if(dan>=NOVO){
+    const k=stDne(dan)-stDne(NOVO)+z*11,t=Math.floor(k/3),o=mod(k,3),
+      geo=o===0?KRAJI[mod(t,KRAJI.length)]:SVET[mod(2*t+o+1,SVET.length)];
+    return [geo,NARAVA[mod(k,NARAVA.length)],ZABAVA[mod(k,ZABAVA.length)]].map(s=>casa(s,r));
+  }
   return [SVET[mod(n,SVET.length)],DOMA[mod(n,DOMA.length)],MIX[mod(n,MIX.length)]].map(s=>casa(s,r));
 }
-/* Vaja: ena skupina držav in dve drugi, brez današnjih skupin in brez tistih iz zadnje vaje. */
+/* Vaja: po ena skupina iz geografije, narave in zabave, brez današnjih skupin in brez tistih iz zadnje vaje. */
 function vaja(){
   const r=Math.random,nedavne=new Set([...dnevne(danes()).map(c=>c.sk.id),...(shramba.vaja||[])]),izbrane=[];
   const iz=a=>{
     const b=a.filter(s=>!nedavne.has(s.id)&&!izbrane.some(x=>x.ime===s.ime));
     izbrane.push(b[Math.floor(r()*b.length)]);
   };
-  iz(SVET);iz([...DOMA,...MIX]);iz([...DOMA,...MIX]);
+  iz(r()<.35?KRAJI:SVET);iz(NARAVA);iz(ZABAVA);
   shramba.vaja=izbrane.map(s=>s.id);shrani();
   return izbrane.map(s=>casa(s,r));
 }
@@ -41,7 +48,7 @@ function vaja(){
 const male=s=>s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const gole=s=>male(s).replace(/đ/g,'d').replace(/ß/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const imena=x=>[x.ime,...x.tudi];
-const VSE=new Set([...SVET,...DOMA,...MIX].flatMap(k=>k.s.flatMap(imena).map(gole)));
+const VSE=new Set([...SVET,...KRAJI,...NARAVA,...ZABAVA].flatMap(k=>k.s.flatMap(imena).map(gole)));
 function razdalja(a,b){
   const d=Array.from({length:a.length+1},(_,i)=>[i]);
   for(let j=1;j<=b.length;j++)d[0][j]=j;
@@ -119,7 +126,7 @@ function narisi(nov){
   if(igra.konecIgre)return konec();
   $('cat').textContent=sk.ime;
   $('goal').innerHTML=`${st(c.cilj,sk)}${sk.enota?` <small>${esc(sk.enota)}</small>`:''}`;
-  $('meta').textContent=`Šteje ${sk.kaj}. ${sk.primer}`;
+  $('meta').textContent=`${/^(naslovi|zmage|zlate|vse) /.test(sk.kaj)?'Štejejo':'Šteje'} ${sk.kaj}. ${sk.primer}${sk.odprt?` Na seznamu: ${sk.s.length} ${sk.odprt}.`:''}`;
   $('vessel').className='vessel'+(prelito(i)?' over':'');
   $('vessel').innerHTML=steklo(i,nov,true)+`<p class="sum"><span>V čaši: ${zEnoto(vsota(i),sk)}</span><span>${prelito(i)?'Čez: '+zEnoto(vsota(i)-c.cilj,sk):'Do črte: '+zEnoto(c.cilj-vsota(i),sk)}</span></p>
     <ul class="list">${o.map((x,k)=>`<li style="--c:${BARVE[k]}"><span>${esc(x.ime)}</span><b>${zEnoto(x.v,sk)}</b></li>`).join('')}</ul>`;

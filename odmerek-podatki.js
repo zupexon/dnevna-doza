@@ -689,6 +689,1349 @@ const POSLANCI=`
 *Malta|6
 `;
 
+/* največja hitrost v km/h, zgornja vrednost; Wikipedija (Fastest animals) in National Geographic */
+const HITROST=`
+*Sokol selec|389|Sokol
+*Planinski orel|320|Orel
+Hudournik|169
+*Netopir|160
+Fregata|153
+*Golob|149
+Albatros|127
+*Gepard|121
+*Jadrovnica|109
+*Kolibri|98
+*Noj|97
+*Mečarica|97
+*Vilorogi|89|Vilorog,Vilasta antilopa,Vilorogec
+*Konj|89
+*Springbok|88|Antilopa skakačica
+*Gnu|81
+*Gazela|81
+Antilopa|80|Impala
+*Zajec|80
+*Tuna|76
+Mako|72|Morski pes mako,Morski pes
+*Jelen|72|Vapiti
+*Kenguru|71
+Hijenski pes|71
+*Hrt|70|Pes
+*Zebra|70
+*Kojot|69
+*Kamela|65|Enogrba kamela,Dromedar
+*Tiger|64
+*Volk|60
+*Hijena|60
+*Žirafa|60
+*Lev|59
+*Leopard|58
+*Kunec|56|Zajček
+*Los|56
+Šakal|56
+Bivol|56|Afriški bivol
+Bizon|56
+*Orka|56|Kit ubijalec
+*Medved|56|Rjavi medved,Grizli
+*Nosorog|55
+*Bradavičarka|55|Bradavičasta svinja
+*Severni jelen|51
+Emu|50
+Kazuar|50
+*Lisica|48
+*Mačka|48
+*Modri kit|48|Sinji kit,Kit
+*Človek|44
+Vombat|40
+Gorila|40
+*Šimpanz|40
+*Severni medved|40|Polarni medved,Beli medved
+*Delfin|35
+Kapibara|35
+Iguana|35|Legvan
+Želva usnjača|35|Usnjača,Morska želva
+*Panda|32|Veliki panda,Orjaški panda
+Merkat|32|Surikata
+*Povodni konj|30|Hipopotam
+*Divja svinja|30|Divji prašič,Merjasec
+Kit grbavec|27|Grbavec
+*Slon|25
+*Rakun|24
+*Črna mamba|23|Mamba,Kača
+Komodoški varan|20|Komodski zmaj,Varan,Komodoški zmaj
+*Veverica|19
+*Prašič|18|Svinja
+*Kokoš|14|Kura,Petelin
+*Pingvin|9|Cesarski pingvin
+Jež|6
+Pajek|2
+*Želva|0|Kornjača
+*Polž|0
+*Lenivec|0
+`;
+
+/* povprečna brejost v dnevih; Wikipedija (List of mammalian gestation durations) */
+const BREJOST=`
+*Afriški slon|670|Slon
+Azijski slon|609|Indijski slon
+Kit glavač|535|Glavač
+Orka|532|Kit ubijalec
+*Nosorog|467|Beli nosorog
+Mrož|456
+Črni nosorog|450
+*Žirafa|430
+Beluga|408
+Morska krava|396|Lamantin
+*Kamela|390|Dvogrba kamela
+*Zebra|390
+Tapir|379
+*Osel|365
+*Delfin|364
+Morski lev|350
+Alpaka|345
+*Konj|336
+*Modri kit|335|Sinji kit,Kit
+Morski slon|335
+*Lama|330
+*Krava|283|Govedo
+Bizon|285
+*Človek|270
+Pliskavka|270
+*Gorila|257
+Jak|255
+Vilorogi|246|Vilorog,Vilasta antilopa
+*Los|245
+Vapiti|245
+*Polarni medved|241|Severni medved,Beli medved
+*Šimpanz|240
+*Jelen|238|Navadni jelen
+*Povodni konj|237|Hipopotam
+Orangutan|234
+Bonobo|228
+Damjak|228
+*Medved|215|Rjavi medved,Grizli
+Severni jelen|215
+Mravljiščar|180
+*Pavijan|185
+Impala|191|Antilopa
+Gazela|165
+*Koza|150
+*Ovca|150
+Lemur|128
+*Panda|127|Orjaški panda,Veliki panda
+*Bober|122
+*Divja svinja|120|Divji prašič,Merjasec
+Pasavec|120
+*Prašič|113|Svinja
+Ježevec|112
+Činčila|110
+*Tiger|109
+*Lev|108
+*Leopard|93
+*Gepard|92
+Puma|90
+*Hijena|90
+Vidra|73
+*Morski prašiček|65|Budra
+Dihur|41|Fretka
+*Skunk|65
+*Volk|64
+*Mačka|64
+*Rakun|63
+Šakal|62
+Kojot|62
+*Pes|61
+Ris|60|Kanadski ris
+Jazbec|60
+Netopir|55
+*Lisica|52
+Nutrija|132
+*Kenguru|42
+*Zajec|41
+*Veverica|38
+*Jež|34
+*Koala|34
+*Kunec|31|Zajček
+Pižmovka|29
+Vombat|27
+Kvoka|26
+*Podgana|22
+*Hrček|16|Zlati hrček
+*Miš|19
+Oposum|12
+`;
+
+/* kilokalorije na 100 g; USDA SR Legacy */
+const HRANA=`
+*Sončnično olje|884|Olje
+*Olivno olje|884|Oljčno olje
+*Maslo|717|Puter
+*Mast|902|Svinjska mast
+*Orehi|654|Oreh
+*Lešniki|628|Lešnik
+*Temna čokolada|598|Črna čokolada
+*Arašidovo maslo|588|Kikiriki maslo
+*Mandlji|579|Mandelj
+*Arašidi|567|Arašid,Kikiriki
+Pistacije|560|Pistacija
+Indijski oreščki|553|Indijski oreh
+*Slanina|541|Panceta,Hrustljava slanina
+*Mlečna čokolada|535|Čokolada
+*Čips|532
+Chia semena|486|Čija semena,Chia,Čija
+Sončnična semena|584|Sončnične semenke
+*Piškoti|450|Ovseni piškoti,Piškot
+*Krof|421|Krofi,Donut
+*Salama|425
+*Rogljiček|406|Rogljič,Croissant,Rogljički
+Cheddar|403|Čedar
+*Parmezan|392
+*Kosmiči|389|Ovseni kosmiči,Oves
+*Sladkor|387
+Preste|384|Presta,Slane palčke
+*Gavda|356|Gouda,Sir
+Kokos|354
+*Kremni sir|350|Philadelphia
+*Ajda|343
+*Sladka smetana|340|Smetana
+Marshmallow|318|Penice,Peni
+*Med|304
+*Mocarela|299|Mozzarella
+*Rozine|299|Rozina
+*Hrenovka|290|Hrenovke
+Datlji|277|Datelj
+*Marmelada|278|Džem
+*Beli kruh|266|Kruh
+*Pica|268|Pizza
+*Feta|265
+Rženi kruh|259
+Polnozrnat kruh|252
+*Hamburger|264|Burger
+*Pomfrit|312|Pomfri,Ocvrt krompir
+*Humus|237
+Vodka|231
+*Palačinke|227|Palačinka
+*Sladoled|207|Vanilijev sladoled
+*Losos|206
+Sardine|208|Sardina
+Kisla smetana|198
+Tuna|198|Tuna v olju
+Čičerika|164
+*Avokado|160
+*Testenine|158|Makaroni,Špageti,Pašta
+*Jajce|155|Jajca,Kuhano jajce
+Česen|149
+Šunka|164
+Olive|116|Oliva
+Leča|116
+*Fižol|127
+Lazanja|130
+*Koruza|96
+*Skuta|98
+Kozice|99|Rakci,Škampi
+Lignji|175|Ocvrti lignji,Kalamari
+*Banana|89|Banane
+*Krompir|87|Kuhan krompir
+Grah|84
+Granatno jabolko|83
+*Vino|85|Rdeče vino
+Figa|74|Fige,Smokva
+Češnje|63|Češnja
+Kivi|61
+*Mleko|61
+*Jogurt|61
+Mango|60
+Gorčica|60|Senf
+Hruška|57|Hruške
+Borovnice|57|Borovnica
+*Jabolko|52|Jabolka
+Maline|52|Malina
+*Ananas|50
+Marelica|48|Marelice
+*Pomaranča|47|Pomaranče
+Sliva|46|Slive
+*Pomarančni sok|45
+*Red Bull|43|Energijska pijača
+Rdeča pesa|43|Pesa
+*Korenje|41|Korenček
+Čebula|40
+Breskev|39|Breskve
+Brokoli|34
+Melona|34
+*Jagode|32|Jagoda
+*Lubenica|30|Lubenice
+Limona|29|Limone
+Paprika|26
+Buča|26|Bučka
+Cvetača|25
+Zelje|25
+Jajčevec|25|Melancana
+Špinača|23
+Gobe|22|Šampinjoni,Šampinjon,Goba
+Šparglji|20|Beluši
+Kislo zelje|19
+*Paradižnik|18
+Redkvica|16|Redkev
+*Kumara|15|Kumare
+*Solata|14|Zelena solata
+Kisle kumarice|11|Kumarice
+*Kava|1
+Čaj|1
+*Voda|0
+`;
+
+/* premer v 100 km */
+const VESOLJE=`
+Sonce|13927
+*Jupiter|1398
+*Saturn|1165
+*Uran|507
+*Neptun|492
+*Zemlja|127
+*Venera|121
+*Mars|68
+*Ganimed|53
+*Titan|51
+*Merkur|49
+*Kalisto|48
+*Io|36
+*Luna|35|Mesec
+*Evropa|31
+Triton|27
+*Pluton|24
+Erida|23|Eris
+Titanija|16
+Haumea|16
+Rea|15
+Oberon|15
+Japet|15
+Makemake|14
+Haron|12|Karon
+Umbriel|12
+Ariel|12
+Diona|11
+Tetida|11|Tetis
+Ceres|9
+Enkelad|5
+Miranda|5
+Vesta|5
+Mimas|4
+Fobos|0
+Deimos|0
+`;
+
+/* dolžina v minutah, kinematografska različica */
+const FILMI=`
+V vrtincu|222|Gone with the Wind
+Boter 2|202|Botra 2,The Godfather Part II
+*Gospodar prstanov: Kraljeva vrnitev|201|Kraljeva vrnitev,Vrnitev kralja,Return of the King,Gospodar prstanov 3
+*Schindlerjev seznam|195|Schindlers List
+*Titanik|194|Titanic
+*Avatar: Pot vode|192|Avatar 2,Pot vode,The Way of Water
+Zelena milja|187|The Green Mile
+*Maščevalci: Zaključek|181|Avengers Endgame,Endgame,Maščevalci Zaključek
+*Oppenheimer|180
+*Gospodar prstanov: Stolpa|179|Stolpa,Dva stolpa,The Two Towers,Gospodar prstanov 2
+*Gospodar prstanov: Bratovščina prstana|178|Bratovščina prstana,Fellowship of the Ring,Gospodar prstanov
+*Boter|175|The Godfather
+*Medzvezdje|169|Interstellar
+Reševanje vojaka Ryana|169|Saving Private Ryan
+Hobit: Nepričakovano potovanje|169|Hobit,The Hobbit
+Troja|163|Troy
+*Avatar|162
+*Harry Potter: Dvorana skrivnosti|161|Dvorana skrivnosti,Harry Potter in dvorana skrivnosti,Harry Potter 2,Chamber of Secrets
+Harry Potter: Ognjeni kelih|157|Ognjeni kelih,Harry Potter in ognjeni kelih,Harry Potter 4,Goblet of Fire
+Dune: Peščeni planet|155|Dune,Peščeni planet
+*Šund|154|Pulp Fiction
+*Harry Potter: Polkrvni princ|153|Polkrvni princ,Harry Potter in polkrvni princ,Harry Potter 6
+*Harry Potter: Kamen modrosti|152|Kamen modrosti,Harry Potter in kamen modrosti,Harry Potter,Harry Potter 1
+*Vitez teme|152|The Dark Knight,Batman Vitez teme
+Dvojna igra|152|The Departed
+*Gladiator|150|Gladiator
+Armageddon|150
+*Izvor|147|Inception,Začetek
+Spider-Man: Ni poti domov|148|No Way Home,Spiderman No Way Home
+Brodolom|144|Cast Away
+Casino Royale|144
+Pirati s Karibov|143|Prekletstvo črnega bisera,Pirati s Karibov 1,Pirates of the Caribbean
+*Forrest Gump|142
+Kaznilnica odrešitve|142|The Shawshank Redemption,Shawshank
+Ujemi me, če me moreš|141|Catch Me If You Can,Ujemi me če moreš
+Harry Potter: Jetnik iz Azkabana|141|Jetnik iz Azkabana,Harry Potter in jetnik iz Azkabana,Harry Potter 3
+Batman: Na začetku|140|Batman Begins
+*Transformerji|140|Transformers
+Klub golih pesti|139|Fight Club
+Harry Potter: Feniksov red|138|Feniksov red,Harry Potter in feniksov red,Harry Potter 5
+*Matrica|136|The Matrix,Matrix
+Črni panter|134|Black Panther
+*Zvezdne vojne: Grozeča prikazen|133|Grozeča prikazen,Phantom Menace
+Joker|122
+Umri pokončno|132|Die Hard
+*Top Gun: Maverick|130|Maverick
+*Jurski park|127|Jurassic Park
+Železni človek|126|Iron Man
+Zvezdne vojne: Imperij vrača udarec|124|Imperij vrača udarec,Empire Strikes Back
+*Žrelo|124|Jaws
+*Zvezdne vojne|121|Star Wars,Vojna zvezd,Zvezdne vojne: Novo upanje,Novo upanje
+*Spider-Man|121|Spiderman,Človek pajek
+Neverjetni|121|The Incredibles,Neverjetna družina
+*Somrak|122|Twilight
+Rocky|120
+Milijonar z ulice|116|Revni milijonar,Slumdog Millionaire
+*Nazaj v prihodnost|116|Back to the Future,Vrnitev v prihodnost
+Osmi potnik|117|Alien
+300|117
+Avtomobili|117|Cars,Avtomobili 1
+*E.T.|115|ET,E T Vesoljček,Vesoljček
+*Barbie|114|Barbika
+Kill Bill|111|Ubila bom Billa
+Ratatouille|111|Ratatuj
+*Top Gun|110
+*Psiho|109|Psycho
+*Mamma Mia|108
+Terminator|107|The Terminator
+*Vaiana|107|Moana
+Coco|105
+*Ledeno kraljestvo|102|Frozen
+Kazablanka|102|Casablanca
+*Sam doma|103|Home Alone
+*Svet igrač 3|103|Toy Story 3
+*Reševanje malega Nema|100|Finding Nemo,Nemo
+Prekrokana noč|99|The Hangover
+Možje v črnem|98|Men in Black
+*WALL-E|97|Wall E
+*V višave|96|Up
+*Vrvež v moji glavi|95|Inside Out,Vrvež v moji glavi 1
+Pošasti iz omare|95|Pošasti,Monsters Inc
+*Jaz, baraba|95|Despicable Me
+Kako izuriti svojega zmaja|98|How to Train Your Dragon
+*Kung fu panda|92
+Super Mario|92|Super Mario Bros
+Minioni|91|Minions
+*Shrek|90|Šrek
+Aladin|90|Aladdin
+*Levji kralj|88|The Lion King
+Mulan|88
+Tarzan|88
+Madagaskar|86|Madagascar
+Borat|84
+Lepotica in zver|84|Beauty and the Beast
+Sneguljčica|83|Snow White
+*Ledena doba|81|Ice Age
+*Svet igrač|81|Toy Story
+Bambi|70
+`;
+
+/* višina do vrha v metrih, z anteno ali konico */
+const STAVBE=`
+*Burj Khalifa|828|Burdž Kalifa,Burdž Halifa,Kalifov stolp
+Merdeka 118|679|Merdeka
+*Tokyo Skytree|634|Skytree,Tokijsko nebesno drevo
+Šanghajski stolp|632|Shanghai Tower
+Lotte World Tower|555|Lotte
+*CN Tower|553|CN stolp,Stolp CN,Toronto
+One World Trade Center|541|World Trade Center,Novi WTC,Freedom Tower
+Ostankino|540|Televizijski stolp Ostankino
+Willis Tower|527|Sears Tower
+*Taipei 101|508|Tajpej 101
+*Petronas|452|Petronasova stolpa,Stolpa Petronas,Petronas Towers
+*Empire State Building|443|Empire State
+*Berlinski televizijski stolp|368|Berlinski stolp,Fernsehturm
+*Dimnik v Trbovljah|360|Trboveljski dimnik,Dimnik Trbovlje,Trbovlje
+Viadukt Millau|343|Millau
+*Tokijski stolp|333|Tokyo Tower
+*Eifflov stolp|330|Eiffel,Eiffelov stolp
+*Burj Al Arab|321|Burdž al Arab
+*Chrysler Building|319|Chrysler
+*The Shard|310|Shard
+Donauturm|252|Donavski stolp
+*Golden Gate|227|Most Golden Gate,Golden Gate Bridge
+Marina Bay Sands|207
+Avalski stolp|205|Avala
+Gateway Arch|192|Lok v St Louisu
+Space Needle|184
+Gherkin|180|The Gherkin
+*Sagrada Familia|173
+Washingtonov spomenik|169|Washington Monument
+Ulmska katedrala|162|Ulm,Ulmski Münster
+*Kölnska katedrala|157|Köln,Koelnska katedrala
+Strasbourška katedrala|142|Strasbourg
+*Keopsova piramida|139|Velika piramida,Piramida,Piramide,Piramida v Gizi
+*Bazilika svetega Petra|137|Sveti Peter,Cerkev svetega Petra,Bazilika sv Petra
+*Štefanova katedrala|136|Stephansdom,Cerkev svetega Štefana,Dunajska katedrala
+*London Eye|135|Londonsko oko
+Firenška katedrala|115|Firence,Santa Maria del Fiore
+Katedrala svetega Pavla|111|St Paul,St Pauls Cathedral
+Milanska katedrala|109|Duomo,Milanski Duomo,Milano
+Zagrebška katedrala|108|Zagreb
+Atomium|102
+*Big Ben|96|Elizabeth Tower
+*Notre-Dame|96|Notre Dame,Notredamska cerkev
+Katedrala svetega Vida|97|Praška katedrala
+*Kip svobode|93
+*Kristalna palača|89|Kristalna palača Ljubljana,BTC Kristalna palača
+Kapitol|88|Capitol
+*Tadž Mahal|73|Taj Mahal
+*Nebotičnik|70|Ljubljanski nebotičnik
+TR3|69|Trg republike 3
+*Opera v Sydneyju|65|Sydneyjska opera,Opera Sydney
+*Stolp v Pisi|57|Poševni stolp,Pisa,Poševni stolp v Pisi
+Hagija Sofija|55|Hagia Sofia,Aja Sofija
+Mariborska stolnica|57
+*Slavolok zmage|50|Arc de Triomphe
+*Kolosej|48
+*Kristus Odrešenik|38|Kip Kristusa,Kristus v Riu,Jezus v Riu
+*Brandenburška vrata|26
+*Bela hiša|21
+`;
+
+/* igralci ene ekipe na igrišču hkrati, v osnovni različici športa */
+const SPORTI=`
+Avstralski nogomet|18
+*Ragbi|15|Rugby
+Galski nogomet|15|Gelski nogomet
+Hurling|15
+Ragbi 13|13|Rugby league
+Kanadski nogomet|12
+*Nogomet|11|Fuzbal
+*Ameriški nogomet|11
+*Kriket|11
+*Hokej na travi|11
+Bandy|11|Bendi
+Lacrosse|10|Lakros
+*Baseball|9|Bejzbol
+Softball|9|Softbol
+Vlečenje vrvi|8
+Korfbal|8
+*Rokomet|7
+*Vaterpolo|7
+*Ultimate frizbi|7|Frizbi,Ultimate,Ultimate frisbee
+Ragbi 7|7|Rugby sevens
+Netball|7|Netbol
+Kabaddi|7|Kabadi
+*Quidditch|7|Kvidič
+*Hokej na ledu|6|Hokej
+*Odbojka|6
+*Floorball|6|Dvoranski hokej,Florbol
+*Košarka|5
+*Futsal|5|Mali nogomet,Dvoranski nogomet
+Nogomet na mivki|5
+Hokej na kotalkah|5
+*Curling|4|Karling
+*Polo|4
+Rokomet na mivki|4
+*Košarka 3x3|3|Ulična košarka,Košarka 3 na 3
+Goalball|3|Golbal
+*Odbojka na mivki|2
+`;
+
+const F1=`
+*Michael Schumacher|7|Schumacher
+*Lewis Hamilton|7|Hamilton
+*Juan Manuel Fangio|5|Fangio
+*Alain Prost|4|Prost
+*Sebastian Vettel|4|Vettel
+*Max Verstappen|4|Verstappen
+*Ayrton Senna|3|Senna
+*Niki Lauda|3|Lauda
+*Nelson Piquet|3|Piquet
+Jackie Stewart|3|Stewart
+Jack Brabham|3|Brabham
+*Fernando Alonso|2|Alonso
+*Mika Häkkinen|2|Hakkinen
+Emerson Fittipaldi|2|Fittipaldi
+Jim Clark|2|Clark
+Graham Hill|2
+Alberto Ascari|2|Ascari
+*Kimi Räikkönen|1|Raikkonen
+*Jenson Button|1|Button
+*Nico Rosberg|1
+*Lando Norris|1|Norris
+*Andrea Kimi Antonelli|1|Antonelli,Kimi Antonelli
+*Damon Hill|1
+*Jacques Villeneuve|1|Villeneuve
+*Nigel Mansell|1|Mansell
+*James Hunt|1|Hunt
+Keke Rosberg|1
+Alan Jones|1|Jones
+Jody Scheckter|1|Scheckter
+Mario Andretti|1|Andretti
+Jochen Rindt|1|Rindt
+Denny Hulme|1|Hulme
+John Surtees|1|Surtees
+Phil Hill|1
+Mike Hawthorn|1|Hawthorn
+Giuseppe Farina|1|Farina,Nino Farina
+`;
+
+/* tipičen delež alkohola v desetinkah odstotka; pri znamkah podatek z etikete */
+const ALKOHOL=`
+*Brezalkoholno pivo|0|Pivo brez alkohola
+*Radler|20
+*Pivo|50|Svetlo pivo
+*Union|49|Pivo Union
+*Laško|49|Zlatorog,Pivo Laško,Laško Zlatorog
+Guinness|42|Temno pivo
+*Corona|45
+*Heineken|50
+*Cider|45|Somersby,Jabolčnik,Jabolčni cider
+Smirnoff Ice|40
+Bacardi Breezer|40|Breezer
+IPA|60|Pivo IPA
+*Cviček|90
+*Kuhano vino|100
+*Prosecco|110|Prosek
+*Aperol|110
+*Belo vino|120
+*Penina|120|Šampanjec,Peneče vino,Champagne
+*Rdeče vino|130|Vino,Teran
+Rose|120|Rosé,Roze
+Medica|150|Medeno vino
+Sake|150|Saké
+*Martini|150|Vermut,Cinzano
+Šeri|170|Sherry
+*Baileys|170|Bejlis
+Portovec|200|Porto,Port
+*Borovničke|200|Borovničevec,Borovničev liker
+Kahlua|200|Kahlúa
+*Malibu|210
+Orehovec|250|Orehov liker
+*Campari|250|Kampari
+Amaretto|280|Disaronno
+*Pelinkovec|280
+Limoncello|300|Limončelo
+*Jägermeister|350|Jegermajster,Jager
+Southern Comfort|350
+Bacardi|375
+*Tekila|380|Tequila
+Sambuka|380|Sambuca
+Becherovka|380
+Pastis|450|Ricard
+Fernet|390|Fernet Branca
+*Vodka|400
+*Viski|400|Whisky,Whiskey,Burbon
+*Jack Daniel's|400|Jack Daniels
+*Rum|400
+*Gin|400|Džin
+*Slivovka|400|Rakija,Žganje,Šnops,Sadjevec,Šnopc,Šljivovica
+*Viljamovka|400|Hruškovec,Viljemovka
+*Brinjevec|400|Brinovec
+*Konjak|400|Cognac,Brandy
+Ouzo|400|Uzo
+Grappa|400|Grapa,Tropinovec
+Cointreau|400|Triple sec
+Unicum|400
+Absint|700|Absinth
+*Stroh|800|Stroh 80
+`;
+
+/* zmage na turnirjih za grand slam med posamezniki do vključno 2026 */
+const TENIS=`
+*Novak Đoković|24|Djokovic,Novak Djokovic,Nole
+*Margaret Court|24|Court
+*Serena Williams|23|Serena
+*Rafael Nadal|22|Nadal,Rafa Nadal
+*Steffi Graf|22|Graf
+*Roger Federer|20|Federer
+Helen Wills|19|Wills,Helen Wills Moody
+*Martina Navratilova|18|Navratilova
+*Chris Evert|18|Evert
+*Pete Sampras|14|Sampras
+*Billie Jean King|12|King
+Roy Emerson|12|Emerson
+*Björn Borg|11|Borg
+*Rod Laver|11|Laver
+Bill Tilden|10|Tilden
+*Monika Seleš|9|Seles,Monica Seles
+Maureen Connolly|9|Connolly
+*Andre Agassi|8|Agassi
+*Ivan Lendl|8|Lendl
+*Jimmy Connors|8|Connors
+Fred Perry|8|Perry
+Ken Rosewall|8|Rosewall
+Suzanne Lenglen|8|Lenglen
+Molla Mallory|8|Mallory
+*Carlos Alcaraz|7|Alcaraz
+*John McEnroe|7|McEnroe
+*Venus Williams|7|Venus
+*Justine Henin|7|Henin
+Mats Wilander|7|Wilander
+John Newcombe|7|Newcombe
+Evonne Goolagong|7|Goolagong
+*Iga Świątek|6|Swiatek,Iga Swiatek
+*Boris Becker|6|Becker
+Stefan Edberg|6|Edberg
+*Jannik Sinner|5|Sinner
+*Marija Šarapova|5|Sharapova,Maria Sharapova,Šarapova
+*Martina Hingis|5|Hingis
+*Naomi Osaka|4|Osaka
+*Arina Sabalenka|4|Sabalenka,Aryna Sabalenka
+Kim Clijsters|4|Clijsters
+Arantxa Sanchez Vicario|4|Sanchez,Sanchez Vicario
+Hana Mandlikova|4|Mandlikova
+Jim Courier|4|Courier
+Guillermo Vilas|4|Vilas
+*Andy Murray|3|Murray
+*Stan Wawrinka|3|Wawrinka
+Gustavo Kuerten|3|Kuerten
+Arthur Ashe|3|Ashe
+Jan Kodeš|3|Kodes
+Virginia Wade|3|Wade
+Jelena Ribakina|3|Rybakina,Elena Rybakina
+Ashleigh Barty|3|Barty
+Angelique Kerber|3|Kerber
+Lindsay Davenport|3|Davenport
+Jennifer Capriati|3|Capriati
+*Alexander Zverev|2|Zverev,Sascha Zverev
+Coco Gauff|2|Gauff
+Simona Halep|2|Halep
+Petra Kvitova|2|Kvitova
+Garbiñe Muguruza|2|Muguruza
+Viktorija Azarenka|2|Azarenka,Victoria Azarenka
+Barbora Krejčikova|2|Krejcikova
+Li Na|2|Na Li
+Amelie Mauresmo|2|Mauresmo
+Mary Pierce|2|Pierce
+Svetlana Kuznecova|2|Kuznetsova
+Tracy Austin|2|Austin
+Marat Safin|2|Safin
+Lleyton Hewitt|2|Hewitt
+Patrick Rafter|2|Rafter
+Jevgenij Kafelnikov|2|Kafelnikov
+Sergi Bruguera|2|Bruguera
+Ilie Nastase|2|Nastase
+Stan Smith|2|Smith
+Johan Kriek|2|Kriek
+*Mima Jaušovec|1|Jaušovec
+*Daniil Medvedjev|1|Medvedev
+*Marin Čilić|1|Čilić
+Goran Ivanišević|1|Ivanišević
+*Emma Raducanu|1|Raducanu
+Dominic Thiem|1|Thiem
+Juan Martin del Potro|1|del Potro
+Andy Roddick|1|Roddick
+Juan Carlos Ferrero|1|Ferrero
+Thomas Muster|1|Muster
+Michael Chang|1|Chang
+Michael Stich|1|Stich
+Pat Cash|1|Cash
+Yannick Noah|1|Noah
+Richard Krajicek|1|Krajicek
+Carlos Moya|1|Moya
+Petr Korda|1|Korda
+Gaston Gaudio|1|Gaudio
+Albert Costa|1|Costa
+Thomas Johansson|1|Johansson
+Ana Ivanović|1|Ivanović
+Iva Majoli|1|Majoli
+Caroline Wozniacki|1|Wozniacki
+Jelena Ostapenko|1|Ostapenko
+Marketa Vondroušova|1|Vondrousova
+Madison Keys|1|Keys
+Sofia Kenin|1|Kenin
+Bianca Andreescu|1|Andreescu
+Sloane Stephens|1|Stephens
+Flavia Pennetta|1|Pennetta
+Marion Bartoli|1|Bartoli
+Samantha Stosur|1|Stosur
+Francesca Schiavone|1|Schiavone
+Gabriela Sabatini|1|Sabatini
+Jana Novotna|1|Novotna
+Conchita Martinez|1|Martinez
+Mirra Andrejeva|1|Andreeva
+Linda Noskova|1|Noskova
+`;
+
+/* vse olimpijske medalje, zimske in poletne */
+const MEDALJE=`
+*Michael Phelps|28|Phelps
+Larisa Latinjina|18|Latynina
+*Marit Bjørgen|15|Bjorgen,Björgen
+Nikolaj Andrianov|15|Andrianov
+*Katie Ledecky|14|Ledecky
+*Ole Einar Bjørndalen|14|Bjorndalen,Björndalen
+Isabell Werth|14|Werth
+Emma McKeon|14|McKeon
+Arianna Fontana|14|Fontana
+*Johannes Høsflot Klæbo|13|Klaebo,Kläbo,Klabo,Johannes Klaebo
+Ireen Wüst|13|Wust
+*Paavo Nurmi|12|Nurmi
+Bjørn Dæhlie|12|Daehlie,Dählie
+Birgit Fischer|12|Fischer
+Ryan Lochte|12|Lochte
+Jenny Thompson|12
+Aleksej Nemov|12|Nemov
+*Mark Spitz|11|Spitz
+*Simone Biles|11|Biles
+Allyson Felix|11|Felix
+Matt Biondi|11|Biondi
+Vera Časlavska|11|Caslavska
+*Carl Lewis|10|Lewis
+Caeleb Dressel|10|Dressel
+Vitalij Ščerbo|10|Scherbo
+*Nadia Comăneci|9|Comaneci
+Lisa Carrington|9|Carrington
+Ian Thorpe|9|Thorpe
+Aleksander Popov|9|Popov
+Johannes Thingnes Bø|9|Johannes Boe,Bö,Johannes Bo
+Emil Hegle Svendsen|9|Svendsen
+Charlotte Kalla|9|Kalla
+Sven Kramer|9|Kramer
+Merlene Ottey|9|Ottey
+*Usain Bolt|8|Bolt
+Kjetil André Aamodt|8|Aamodt
+Shelly-Ann Fraser-Pryce|8|Fraser Pryce
+Bradley Wiggins|8|Wiggins
+Chris Hoy|7|Hoy
+*Leon Štukelj|6|Štukelj
+*Janica Kostelić|6|Janica
+Sarah Sjöström|6|Sjostrom
+Léon Marchand|5|Marchand,Leon Marchand
+Venus Williams|5|Venus
+*Tina Maze|4|Maze
+*Peter Prevc|4
+*Iztok Čop|4|Čop
+*Ivica Kostelić|4|Ivica
+*LeBron James|4|LeBron
+*Jesse Owens|4|Owens
+Kevin Durant|4|Durant
+Serena Williams|4|Serena
+Mo Farah|4|Farah
+Matti Nykänen|5|Nykanen
+Simon Ammann|4|Ammann
+*Luka Špik|3|Špik
+*Rajmond Debevec|3|Debevec
+*Žan Košir|3|Košir
+Miroslav Cerar|3|Cerar
+*Marcel Hirscher|3|Hirscher
+*Novak Đoković|2|Djokovic,Novak Djokovic
+*Rafael Nadal|2|Nadal
+*Roger Federer|2|Federer
+*Janja Garnbret|2|Garnbret
+*Primož Kozmus|2|Kozmus
+*Urška Žolnir|2|Žolnir
+Tina Trstenjak|2|Trstenjak
+*Michael Jordan|2|Jordan
+*Kobe Bryant|2|Kobe
+*Petra Majdič|1|Majdič
+*Tadej Pogačar|1|Pogačar
+*Primož Roglič|1|Roglič
+*Benjamin Savšek|1|Savšek
+Peter Kauzer|1|Kauzer
+Vesna Fabjan|1|Fabjan
+Toni Vodišek|1|Vodišek
+Andreja Leški|1|Leški
+*Lionel Messi|1|Messi
+`;
+
+/* moška zlata žoga 1956–2026 */
+const ZOGA=`
+*Lionel Messi|8|Messi
+*Cristiano Ronaldo|5|CR7
+*Johan Cruyff|3|Cruyff,Cruijff,Kruif
+*Michel Platini|3|Platini
+*Marco van Basten|3|van Basten
+*Ronaldo|2|Ronaldo Nazario,Brazilski Ronaldo
+*Franz Beckenbauer|2|Beckenbauer
+Alfredo Di Stefano|2|Di Stefano
+Kevin Keegan|2|Keegan
+Karl-Heinz Rummenigge|2|Rummenigge
+*Harry Kane|1|Kane
+*Ousmane Dembélé|1|Dembele
+*Rodri|1
+*Karim Benzema|1|Benzema
+*Luka Modrić|1|Modrić
+*Kaká|1|Kaka
+*Fabio Cannavaro|1|Cannavaro
+*Ronaldinho|1
+*Andrij Ševčenko|1|Shevchenko,Ševčenko
+*Pavel Nedvěd|1|Nedved
+*Michael Owen|1|Owen
+*Luís Figo|1|Figo
+*Rivaldo|1
+*Zinedine Zidane|1|Zidane,Zidan
+Matthias Sammer|1|Sammer
+*George Weah|1|Weah
+Hristo Stoičkov|1|Stoichkov,Stoičkov
+*Roberto Baggio|1|Baggio
+Jean-Pierre Papin|1|Papin
+*Lothar Matthäus|1|Matthaus
+Ruud Gullit|1|Gullit
+Igor Belanov|1|Belanov
+Paolo Rossi|1|Rossi
+Allan Simonsen|1|Simonsen
+Oleg Blohin|1|Blokhin
+Gerd Müller|1|Muller
+Gianni Rivera|1|Rivera
+*George Best|1|Best
+Florian Albert|1|Albert
+Bobby Charlton|1|Charlton
+Eusébio|1|Eusebio
+Denis Law|1|Law
+Lev Jašin|1|Yashin,Jašin
+Josef Masopust|1|Masopust
+Omar Sívori|1|Sivori
+Luis Suárez|1|Suarez
+Raymond Kopa|1|Kopa
+Stanley Matthews|1|Matthews
+`;
+
+/* zmage do vključno 2026; leta 1969 so bile štiri zmagovalke */
+const EVRO=`
+*Irska|7
+*Švedska|7
+*Francija|5
+*Luksemburg|5
+*Velika Britanija|5|Združeno kraljestvo,Anglija,VB
+*Nizozemska|5
+*Izrael|4
+*Norveška|3
+*Danska|3
+*Italija|3
+*Ukrajina|3
+*Švica|3
+*Avstrija|3
+*Španija|2
+*Nemčija|2
+Monako|1
+Belgija|1
+Jugoslavija|1
+Estonija|1
+Latvija|1
+*Turčija|1
+*Grčija|1
+*Finska|1
+*Srbija|1
+Rusija|1
+Azerbajdžan|1
+*Portugalska|1
+*Bolgarija|1
+`;
+
+/* stalni zobje odrasle živali; Wikipedija (Dentition) */
+const ZOBJE=`
+*Oposum|50
+*Prašič|44|Svinja
+*Divja svinja|44|Divji prašič,Merjasec
+Krt|44
+*Pes|42
+*Volk|42
+*Lisica|42
+*Medved|42|Rjavi medved
+Šakal|42
+Kojot|42
+Severni medved|42|Polarni medved,Beli medved
+Panda|42|Veliki panda
+Tasmanski vrag|42|Tasmanski hudič
+*Konj|40
+*Rakun|40
+Rovka|40
+Jež|36
+*Kamela|34
+Kenguru|34
+Hijena|34
+Podlasica|34
+Dihur|34|Fretka
+*Človek|32
+*Krava|32|Govedo
+*Ovca|32
+*Koza|32
+*Žirafa|32
+*Šimpanz|32
+*Gorila|32
+Orangutan|32
+*Jelen|34
+Srna|32
+*Mačka|30
+*Lev|30
+*Tiger|30
+Leopard|30
+Gepard|30
+Koala|30
+Ris|28
+*Zajec|28
+*Kunec|28|Zajček
+*Slon|26
+*Veverica|22
+Svizec|22
+*Bober|20
+Morski prašiček|20|Budra
+Činčila|20
+*Miš|16
+*Podgana|16
+*Hrček|16
+Mravljinčar|0
+Kljunaš|0
+Kljunati ježek|0|Ehidna
+*Želva|0
+*Kokoš|0|Kura
+Raca|0
+`;
+
+/* dopolnjena leta ob smrti */
+const LETA=`
+*France Prešeren|48|Prešeren
+*Ivan Cankar|42|Cankar
+Primož Trubar|78|Trubar
+*Srečko Kosovel|22|Kosovel
+*Jože Plečnik|84|Plečnik
+Anton Martin Slomšek|61|Slomšek
+Simon Gregorčič|62|Gregorčič
+Josip Jurčič|37|Jurčič
+Jurij Vega|48|Vega
+*Rihard Jakopič|74|Jakopič
+Ivana Kobilca|64|Kobilca
+Rudolf Maister|60|Maister
+*Leon Štukelj|100|Štukelj
+Janez Drnovšek|57|Drnovšek
+*Josip Broz Tito|87|Tito
+*Albert Einstein|76|Einstein
+*Isaac Newton|84|Newton
+*Nikola Tesla|86|Tesla
+*Marie Curie|66|Curie
+*Charles Darwin|73|Darwin
+*Stephen Hawking|76|Hawking
+Galileo Galilei|77|Galilei,Galileo
+Thomas Edison|84|Edison
+*Leonardo da Vinci|67|da Vinci,Leonardo
+*Michelangelo|88
+*Vincent van Gogh|37|van Gogh
+*Pablo Picasso|91|Picasso
+Claude Monet|86|Monet
+Salvador Dalí|84|Dali
+Frida Kahlo|47|Kahlo
+Andy Warhol|58|Warhol
+*Wolfgang Amadeus Mozart|35|Mozart
+*Ludwig van Beethoven|56|Beethoven
+Johann Sebastian Bach|65|Bach
+Frédéric Chopin|39|Chopin
+*William Shakespeare|52|Shakespeare
+Lev Tolstoj|82|Tolstoj
+Fjodor Dostojevski|59|Dostojevski
+Ernest Hemingway|61|Hemingway
+Oscar Wilde|46|Wilde
+Agatha Christie|85|Christie
+J. R. R. Tolkien|81|Tolkien
+*Ana Frank|15|Anne Frank
+*Elvis Presley|42|Elvis,Presley
+*Michael Jackson|50|Jackson
+*Freddie Mercury|45|Mercury
+*Bob Marley|36|Marley
+*John Lennon|40|Lennon
+*Amy Winehouse|27|Winehouse
+*Kurt Cobain|27|Cobain
+Jimi Hendrix|27|Hendrix
+Janis Joplin|27|Joplin
+Jim Morrison|27|Morrison
+Tupac|25|2Pac,Tupac Shakur
+Avicii|28
+David Bowie|69|Bowie
+Prince|57
+Whitney Houston|48|Houston
+Frank Sinatra|82|Sinatra
+Tina Turner|83
+Édith Piaf|47|Piaf
+Oliver Dragojević|70|Oliver
+*Marilyn Monroe|36|Monroe
+James Dean|24|Dean
+*Charlie Chaplin|88|Chaplin
+Audrey Hepburn|63|Hepburn
+*Bruce Lee|32
+Heath Ledger|28|Ledger
+Robin Williams|63
+Paul Walker|40|Walker
+Matthew Perry|54|Perry
+Walt Disney|65|Disney
+Alfred Hitchcock|80|Hitchcock
+Sean Connery|90|Connery
+*Princesa Diana|36|Diana,Lady Di
+*Kraljica Elizabeta II.|96|Elizabeta II,Kraljica Elizabeta,Elizabeta
+Princ Filip|99
+Kraljica Viktorija|81|Viktorija
+*Kleopatra|39
+*Julij Cezar|55|Cezar
+*Aleksander Veliki|32
+Tutankamon|18
+*Napoleon Bonaparte|51|Napoleon
+Ivana Orleanska|19|Devica Orleanska
+Marija Antoaneta|37
+Marija Terezija|63
+Henrik VIII.|55|Henrik Osmi
+*John F. Kennedy|46|Kennedy,JFK
+*Abraham Lincoln|56|Lincoln
+George Washington|67|Washington
+*Nelson Mandela|95|Mandela
+*Martin Luther King|39|Luther King
+*Mahatma Gandhi|78|Gandhi
+Mati Terezija|87
+Papež Janez Pavel II.|84|Janez Pavel II
+Papež Frančišek|88|Frančišek
+Winston Churchill|90|Churchill
+Adolf Hitler|56|Hitler
+Josif Stalin|74|Stalin
+Vladimir Lenin|53|Lenin
+Che Guevara|39|Guevara
+Fidel Castro|90|Castro
+Karl Marx|64|Marx
+Sigmund Freud|83|Freud
+*Steve Jobs|56|Jobs
+Coco Chanel|87|Chanel
+Neil Armstrong|82|Armstrong
+Jurij Gagarin|34|Gagarin
+*Diego Maradona|60|Maradona
+*Pelé|82
+Johan Cruyff|68|Cruyff
+*Kobe Bryant|41|Kobe
+*Ayrton Senna|34|Senna
+Niki Lauda|70|Lauda
+Muhammad Ali|74|Ali
+Dražen Petrović|28|Petrović
+`;
+
+/* epizode zaključenih serij */
+const SERIJE=`
+Midve z mamo|153|Gilmore Girls
+Urgenca|331|ER
+Supernatural|327|Lovca na duhove
+*Veliki pokovci|279|The Big Bang Theory,Big Bang Theory
+Dva moža in pol|262|Two and a Half Men
+*Sodobna družina|250|Modern Family
+*Prijatelji|236|Friends
+Smallville|217
+*Kako sem spoznal vajino mamo|208|How I Met Your Mother,HIMYM
+*Pisarna|201|The Office
+*Seinfeld|180
+Razočarane gospodinje|180|Desperate Housewives
+*Dr. House|177|House,Zdravnikova vest,House MD
+*Živi mrtveci|177|The Walking Dead,Walking Dead
+Vampirski dnevniki|171|The Vampire Diaries
+*Brooklyn 99|153|Brooklyn Nine Nine
+Parks and Recreation|125|Parks and Rec
+*Suits|134|Dvoboj v oblekah
+*Skrivnostni otok|121|Lost
+Opravljivka|121|Gossip Girl
+Dexter|96
+Domovina|96|Homeland
+Seks v mestu|94|Sex and the City
+Oglaševalci|92|Mad Men
+*Oranžna je nova črna|91|Orange Is the New Black
+Beg iz zapora|90|Prison Break
+*Vikingi|89|Vikings
+*Sopranovi|86|The Sopranos,Sopranos
+*Igra prestolov|73|Game of Thrones
+*Hiša iz kart|73|House of Cards
+Better Call Saul|63|Pokličite Saula
+*Kriva pota|62|Breaking Bad
+*Krona|60|The Crown
+Skrivna naveza|60|The Wire
+Downton Abbey|52
+*Stranger Things|42|Zadeve čudne
+*La Casa de Papel|41|Money Heist,Papirnata hiša
+Succession|39|Nasledstvo
+*Peaky Blinders|36|Birmingham peaky blinders
+Narcos|30
+*Dark|26|Tema
+*Squid Game|22|Igra lignja
+Mr. Bean|15|Mister Bean,Gospod Bean
+*Sherlock|13
+Fawlty Towers|12|Hotel Fawlty,Faulty Towers
+Fleabag|12
+Črni gad|24|Blackadder
+*Mladi Sheldon|141|Young Sheldon
+Bratovščina|10|Band of Brothers
+*Damin gambit|7|Queens Gambit,The Queens Gambit
+*Černobil|5|Chernobyl
+`;
+
+/* mednarodna klicna številka brez + */
+const KLICNE=`
+Afganistan|93
+*Albanija|355
+Alžirija|213
+Andora|376
+Angola|244
+*Argentina|54
+Armenija|374
+*Avstralija|61
+*Avstrija|43
+Azerbajdžan|994
+Bahrajn|973
+Bangladeš|880
+*Belgija|32
+Belize|501
+Belorusija|375
+Benin|229
+Bocvana|267
+*Bolgarija|359
+Bolivija|591
+*Bosna in Hercegovina|387|Bosna,BiH
+*Brazilija|55
+Brunej|673
+Burkina Faso|226
+Burundi|257
+Butan|975
+*Ciper|357
+*Danska|45
+Demokratična republika Kongo|243|DR Kongo
+Džibuti|253
+*Egipt|20
+Ekvador|593
+Ekvatorialna Gvineja|240
+Eritreja|291
+Estonija|372
+Esvatini|268
+Etiopija|251
+Fidži|679
+Filipini|63
+*Finska|358
+*Francija|33
+Gabon|241
+Gambija|220
+Gana|233
+Gruzija|995
+*Grčija|30
+Gvajana|592
+Gvatemala|502
+Gvineja Bissau|245
+Gvineja|224
+Haiti|509
+Honduras|504
+*Hrvaška|385
+*Indija|91
+Indonezija|62
+Irak|964
+Iran|98
+*Irska|353
+*Islandija|354
+*Italija|39
+*Izrael|972
+*Japonska|81
+Jemen|967
+Jordanija|962
+*Južna Koreja|82
+Južni Sudan|211
+*Južnoafriška republika|27
+Kambodža|855
+Kamerun|237
+*Kanada|1
+Katar|974
+Kazahstan|7
+Kenija|254
+Kirgizistan|996
+Kiribati|686
+*Kitajska|86
+Kolumbija|57
+Komori|269
+Kongo|242|Kongo - Brazzaville
+Kosovo|383
+Kostarika|506
+Kuba|53
+Kuvajt|965
+Laos|856
+Latvija|371
+Lesoto|266
+Libanon|961
+Liberija|231
+Libija|218
+Lihtenštajn|423
+Litva|370
+*Luksemburg|352
+Madagaskar|261
+*Madžarska|36
+Malavi|265
+Maldivi|960
+Malezija|60
+Mali|223
+*Malta|356
+*Maroko|212
+Marshallovi otoki|692
+Mavretanija|222
+Mavricij|230
+*Mehika|52
+Mikronezija|691
+Mjanmar|95|Burma
+Moldavija|373
+Monako|377
+Mongolija|976
+Mozambik|258
+Namibija|264
+Nauru|674
+*Nemčija|49
+Nepal|977
+Nigerija|234
+Niger|227
+Nikaragva|505
+*Nizozemska|31|Holandija
+*Norveška|47
+*Nova Zelandija|64
+Oman|968
+Pakistan|92
+Palav|680
+Palestina|970|Palestinsko ozemlje
+Panama|507
+Papua Nova Gvineja|675
+Paragvaj|595
+Peru|51
+*Poljska|48
+*Portugalska|351
+*Romunija|40
+Ruanda|250
+*Rusija|7
+Salomonovi otoki|677
+Salvador|503
+Samoa|685
+San Marino|378
+Saudova Arabija|966
+Sejšeli|248
+Senegal|221
+Severna Koreja|850
+*Severna Makedonija|389|Makedonija
+Sierra Leone|232
+Singapur|65
+Sirija|963
+Slonokoščena obala|225
+*Slovaška|421
+*Slovenija|386
+Somalija|252
+*Srbija|381
+Srednjeafriška republika|236
+Sudan|249
+Surinam|597
+Sveti Tomaž in Princ|239
+Tadžikistan|992
+*Tajska|66
+Tajvan|886
+Tanzanija|255
+Timor-Leste|670
+Togo|228
+Tonga|676
+*Tunizija|216
+Turkmenistan|993
+*Turčija|90
+Tuvalu|688
+Uganda|256
+*Ukrajina|380
+Urugvaj|598
+Uzbekistan|998
+Vanuatu|678
+Vatikan|39
+Venezuela|58
+Vietnam|84
+Zambija|260
+*Združene države Amerike|1|ZDA,Amerika
+*Združeni arabski emirati|971|ZAE,Emirati,Dubaj
+*Združeno kraljestvo|44|Velika Britanija,Anglija,VB
+Zelenortski otoki|238
+Zimbabve|263
+Čad|235
+*Češka|420|Češka republika
+Čile|56
+*Črna gora|382
+*Španija|34
+Šrilanka|94
+*Švedska|46
+*Švica|41
+`;
+
 const vrste=s=>s.trim().split('\n').map(v=>{const [i,n,a]=v.split('|');return {ime:i.replace('*',''),v:+n,znan:i[0]==='*',tudi:a?a.split(','):[]}});
 const drz=DRZAVE.trim().split('\n').map(v=>{const [ime,o,p,s,a]=v.split('|');return {ime,o,p:+p,s:+s,tudi:a?a.split(','):[]}});
 const preb=f=>drz.filter(f).map(d=>({ime:d.ime,v:d.p,znan:d.p>=15,tudi:d.tudi}));
@@ -728,5 +2071,38 @@ const MIX=[
  {id:'elek',ime:'Ameriške zvezne države',enota:'elektorjev',kratko:'',dec:0,kaj:'elektorski glasovi na predsedniških volitvah 2024 in 2028',primer:'Aljaska ima 3 elektorje.',s:vrste(ELEKTORJI)},
  {id:'poslanci',ime:'Članice Evropske unije',enota:'evroposlancev',kratko:'',dec:0,kaj:'sedeži v Evropskem parlamentu',primer:'Slovenija ima 9 poslancev.',s:vrste(POSLANCI)}
 ];
-globalThis.ODMEREK={SVET,DOMA,MIX};
+const izMix=id=>MIX.find(x=>x.id===id);
+/* odprt: seznam zajame le znane primere, zato igra pove, koliko jih je */
+const nova=(id,ime,enota,kratko,dec,kaj,primer,S,o)=>({id,ime,enota,kratko,dec,kaj,primer,s:vrste(S),...o});
+/* Razpored od 24. 12. 2026: ena čaša iz geografije (SVET ali KRAJI), ena iz NARAVA, ena iz ZABAVA. */
+const KRAJI=[
+ nova('klicne','Klicne številke držav','','',0,'mednarodna klicna številka brez plusa','Slovenija ima +386, torej 386.',KLICNE),
+ ...DOMA
+];
+const NARAVA=[
+ nova('hitrost','Hitrost živali','km/h','km/h',0,'največja hitrost živali','Slon doseže 25 km/h.',HITROST,{odprt:'živali'}),
+ nova('alkohol','Alkoholne pijače','%','%',1,'delež alkohola','Vodka ima običajno 40 %.',ALKOHOL,{odprt:'pijač'}),
+ nova('zobje','Zobje živali','zob','',0,'število zob odrasle živali','Človek jih ima 32.',ZOBJE,{odprt:'živali'}),
+ nova('hrana','Hrana in pijača','kcal','kcal',0,'energija v 100 gramih','Jabolko ima 52 kcal.',HRANA,{odprt:'živil'}),
+ nova('vesolje','Planeti, lune in druga telesa v Osončju','tisoč km','tisoč km',1,'premer','Zemlja meri 12,7 tisoč km.',VESOLJE,{odprt:'teles'}),
+ nova('brejost','Brejost živali','dni','dni',0,'povprečno trajanje brejosti pri sesalcih','Mačka je breja 64 dni.',BREJOST,{odprt:'sesalcev'}),
+ izMix('elem')
+];
+const ZABAVA=[
+ nova('tenis','Teniški zmagovalci grand slamov','naslovov','',0,'naslovi med posamezniki do vključno 2026','Andy Murray ima 3 naslove.',TENIS,{odprt:'igralcev in igralk',min:20}),
+ nova('leta','Koliko let so dočakali','let','let',0,'starost znane osebe ob smrti','Prešeren je dočakal 48 let.',LETA,{odprt:'oseb'}),
+ nova('sporti','Ekipni športi','igralcev','',0,'število igralcev ene ekipe na igrišču','Pri odbojki jih je 6.',SPORTI,{odprt:'športov',min:20}),
+ nova('filmi','Filmi','minut','min',0,'dolžina filma','Shrek traja 90 minut.',FILMI,{odprt:'filmov'}),
+ izMix('nba'),
+ nova('serije','Televizijske serije','epizod','',0,'število vseh epizod','Igra prestolov jih ima 73.',SERIJE,{odprt:'zaključenih serij'}),
+ nova('medalje','Olimpijske medalje športnikov','medalj','',0,'vse olimpijske medalje športnika ali športnice','Tina Maze ima 4.',MEDALJE,{odprt:'športnikov',min:15}),
+ nova('stavbe','Znamenite zgradbe','m','m',0,'višina do vrha, z anteno ali konico','Ljubljanski Nebotičnik meri 70 m.',STAVBE,{odprt:'zgradb'}),
+ nova('f1','Prvaki Formule 1','naslovov','',0,'naslovi svetovnega prvaka do vključno 2026','Fernando Alonso ima 2 naslova.',F1,{min:12}),
+ nova('evro','Zmagovalke Evrovizije','zmag','',0,'zmage države na Evroviziji do vključno 2026','Italija ima 3.',EVRO,{min:14}),
+ izMix('liga'),
+ nova('zoga','Dobitniki zlate žoge','zlatih žog','',0,'zlate žoge v moškem nogometu do vključno 2026','Luka Modrić ima 1.',ZOGA,{min:8}),
+ izMix('elek'),
+ izMix('poslanci')
+];
+globalThis.ODMEREK={SVET,DOMA,MIX,KRAJI,NARAVA,ZABAVA};
 }
