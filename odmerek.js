@@ -25,9 +25,16 @@ function dnevne(dan){
   const z=zamenjava(dan),r=nakljucno(stDne(dan)*7919+104729+z*65537),n=stDne(dan)+z*8;
   return [SVET[mod(n,SVET.length)],DOMA[mod(n,DOMA.length)],MIX[mod(n,MIX.length)]].map(s=>casa(s,r));
 }
+/* Vaja: ena skupina držav in dve drugi, brez današnjih skupin in brez tistih iz zadnje vaje. */
 function vaja(){
-  const r=Math.random,iz=a=>a[Math.floor(r()*a.length)];
-  return [SVET,DOMA,MIX].map(a=>casa(iz(a),r));
+  const r=Math.random,nedavne=new Set([...dnevne(danes()).map(c=>c.sk.id),...(shramba.vaja||[])]),izbrane=[];
+  const iz=a=>{
+    const b=a.filter(s=>!nedavne.has(s.id)&&!izbrane.some(x=>x.ime===s.ime));
+    izbrane.push(b[Math.floor(r()*b.length)]);
+  };
+  iz(SVET);iz([...DOMA,...MIX]);iz([...DOMA,...MIX]);
+  shramba.vaja=izbrane.map(s=>s.id);shrani();
+  return izbrane.map(s=>casa(s,r));
 }
 
 /* ---------- prepoznavanje odgovorov ---------- */
@@ -139,8 +146,8 @@ function konec(){
   $('total').innerHTML=`${t}<small>od 300 točk</small>`;
   $('trio').innerHTML=igra.case.map((c,i)=>`<div class="${prelito(i)?'over':''}">${steklo(i,false,false)}<p><b>${tocke(i)}</b>${stran(i)}<br>${esc(c.sk.ime)}</p></div>`).join('');
   $('share').hidden=!igra.dnevna;
-  $('again').textContent=igra.dnevna?'Igraj za vajo':'Še ena vaja';
-  $('smsg').textContent=igra.dnevna?'Nove čaše pridejo zjutraj ob 7.50.':'Vaja se ne šteje v statistiko.';
+  $('again').textContent=igra.dnevna?'Vadi s tremi novimi':'Še tri nove za vajo';
+  $('smsg').textContent=igra.dnevna?'Nove čaše pridejo zjutraj ob 7.50.':'Vaja ne šteje za lestvico in statistiko.';
 }
 function statistika(){
   const d=Object.entries(shramba.dnevi).filter(([,x])=>typeof x.tocke==='number').map(([k,x])=>[stDne(k),x.tocke]).sort((a,b)=>b[0]-a[0]);
