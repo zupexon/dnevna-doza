@@ -1,5 +1,376 @@
 [
 {
+"date": "2026-12-25",
+"headline": "Božič s premirjem, a brez miru",
+"lede": "V Ukrajini velja prvo praznično premirje, a si strani že očitata kršitve, papež Leon primerja današnje napetosti s hladno vojno, astronavti pa v vesolju popravljajo hladilni sistem postaje. Plus: zakaj imaš rad stvari, ki si jih sestavil sam, in Kantovo pravilo za vsako odločitev.",
+"world": [
+{
+"title": "Premirje velja, zaupanja ni",
+"img": {
+"file": "Flag of Ukraine.svg",
+"caption": "Zastava Ukrajine.",
+"credit": "Wikimedia Commons",
+"license": "javna last"
+},
+"paras": [
+"V sredo zvečer se je začelo prvo od treh 48-urnih prazničnih premirij med Rusijo in Ukrajino. Fronta je večinoma utihnila, a sta si strani že v prvih urah očitali kršitve. Moskva je zavrnila predlog Zelenskega, da bi premirje podaljšali čez 8. januar.",
+"Vojaki na fronti pri Zaporožju so za Reuters povedali, da premirju zaupajo le napol: dva dni brez granat sta olajšanje, ne pa konec. V Kijevu je 34-letna vdova Jana Jasinska božično drevesce postavila ob spomenik možu, mejnemu policistu, ki je padel leta 2022 med obrambo Mariupola, pristaniškega mesta, ki ga je Rusija po večmesečnem obleganju zavzela in skoraj povsem porušila.",
+"Kot smo pisali včeraj, je Rusija tik pred začetkom premirja izstrelila več kot 80 raket in 200 dronov. Takšna premirja so v tej vojni redka: zadnje večje so poskušali že v prvih letih, a so se hitro sesula. Če bo tokratno zdržalo vse tri kroge do pravoslavnega božiča 7. januarja, bi lahko bila to osnova za resnejša pogajanja."
+]
+},
+{
+"title": "Papež Leon: svet kot v šestdesetih",
+"img": {
+"file": "Coat of arms of Vatican City.svg",
+"caption": "Grb Vatikana.",
+"credit": "Wikimedia Commons",
+"license": "javna last"
+},
+"paras": [
+"Papež **Leon XIV.** je v pridigi na sveti večer opozoril na „zapletene niti“ v svetovnih razmerah in današnje napetosti primerjal s **hladno vojno** v šestdesetih letih (obdobjem po drugi svetovni vojni, ko sta si ZDA in Sovjetska zveza stali nasproti z jedrskim orožjem, a se nista neposredno spopadli). Šestdeseta so bila čas kubanske raketne krize leta 1962, ko je bil svet najbližje jedrski vojni.",
+"Leon XIV., rojen v Chicagu kot Robert Prevost, je bil izvoljen maja 2025 kot prvi papež iz ZDA. To je njegov drugi božič na čelu Cerkve. Primerjava ni naključna: hkrati poteka vojna med ZDA in Iranom, vojna v Ukrajini, napetosti med ZDA in Kitajsko, na Kubi pa se ljudje bojijo ameriškega napada (več spodaj). Papež je pozval k enotnosti in pogovoru."
+]
+},
+{
+"title": "Popravilo na višini 400 kilometrov",
+"img": {
+"file": "International Space Station after undocking of STS-132.jpg",
+"caption": "Mednarodna vesoljska postaja.",
+"credit": "Wikimedia Commons",
+"license": "javna last"
+},
+"paras": [
+"Ameriški astronavt Anil Menon in kanadski astronavt Joshua Kutryk sta na **Mednarodni vesoljski postaji** (ISS, laboratoriju, ki od leta 2000 neprekinjeno kroži okoli Zemlje in na katerem stalno živi posadka) opravila več kot šesturni vesoljski sprehod. Popraviti sta morala pokvarjeno črpalko v enem od dveh zunanjih hladilnih krogov.",
+"Postaja se ohlaja z amoniakom, ki kroži po ceveh zunaj postaje in oddaja toploto, ki jo ustvarjajo naprave in ljudje, v vesolje. Brez hlajenja bi se postaja pregrela. Ko je črpalka v ponedeljek odpovedala, so v nadzornem centru izklopili nekatere nenujne sisteme, da bi razbremenili drugi krog.",
+"Delo ni bilo končano: astronavta sta odklopila dve od štirih cevi, druge dve pa je blokirala zataknjena objemka. NASA načrtuje še enega ali več sprehodov. Vseh sedem članov posadke je na varnem. ISS je stara že več kot četrt stoletja in naj bi jo okoli leta 2030 namerno spustili v ocean, zato so take okvare vse pogostejše."
+]
+},
+{
+"title": "Trump bo omejil čipe, Kitajska grozi",
+"img": {
+"file": "Flag of the People's Republic of China.svg",
+"caption": "Zastava Ljudske republike Kitajske.",
+"credit": "Wikimedia Commons",
+"license": "javna last"
+},
+"paras": [
+"Včeraj smo pisali o podaljšanju trgovinskega premirja med ZDA in Kitajsko. Dan kasneje je Trump povedal, da bo podpisal zakon, ki Kitajski otežuje dostop do naprednih ameriških čipov za umetno inteligenco. Peking je takoj zagrozil s protiukrepi, v svojem letnem poročilu Svetovni trgovinski organizaciji (WTO, organizaciji, ki postavlja pravila mednarodne trgovine) pa ZDA obtožuje zlorabe izvoznih omejitev.",
+"Ta poteza bo preizkusila, koliko je premirje vredno. Kitajska ima v rokah močan adut, redke zemlje, brez katerih ameriška industrija težko dela. Pod drobnogledom je tudi ameriški velikan Nvidia, ki izdeluje najzmogljivejše čipe za umetno inteligenco in je imel na Kitajskem velik del prodaje."
+]
+},
+{
+"title": "Kuba se boji napada, Libija odpira letališče",
+"img": {
+"file": "Flag of Cuba.svg",
+"caption": "Zastava Kube.",
+"credit": "Wikimedia Commons",
+"license": "javna last"
+},
+"paras": [
+"Prebivalci Havane z zaskrbljenostjo spremljajo poročila, da ZDA razmišljajo o vojaških napadih na Kubo. Uradne potrditve ni, mediji se sklicujejo na anonimne vire. Kuba je že od leta 1962 pod ameriškim gospodarskim **embargom** (prepovedjo trgovanja), zadnje mesece pa ZDA vojaško pritiskajo na Venezuelo, ki je glavna kubanska zaveznica in dobaviteljica nafte. Kubanska vlada je obrambo razglasila za prednostno nalogo.",
+"Iz Libije pa prihaja redka dobra novica: mednarodno letališče v Tripoliju je po približno 12 letih spet odprto za komercialne lete. Zaprli so ga leta 2014, ko so ga v spopadih med milicami skoraj povsem uničili. Premier Abdulhamid Dbeibah je napovedal še gradnjo drugega terminala."
+]
+}
+],
+"quiz": [
+{
+"q": "Do katerega datuma trajajo praznična premirja v Ukrajini?",
+"o": [
+"31. decembra",
+"1. januarja",
+"8. januarja",
+"15. januarja"
+],
+"a": 2,
+"why": "Zadnje premirje velja za pravoslavni božič in se izteče 8. januarja."
+},
+{
+"q": "S katerim obdobjem je papež Leon XIV. primerjal današnje napetosti?",
+"o": [
+"S prvo svetovno vojno",
+"S hladno vojno v šestdesetih",
+"Z razpadom Jugoslavije",
+"S srednjim vekom"
+],
+"a": 1,
+"why": "Primerjal jih je s hladno vojno, ko je svet ob kubanski krizi skoraj zašel v jedrsko vojno."
+},
+{
+"q": "S čim se hladi Mednarodna vesoljska postaja?",
+"o": [
+"Z vodo",
+"Z amoniakom",
+"S tekočim dušikom",
+"Z zrakom"
+],
+"a": 1,
+"why": "Amoniak kroži po zunanjih ceveh in oddaja toploto v vesolje."
+},
+{
+"q": "Od kdaj je Kuba pod ameriškim embargom?",
+"o": [
+"1959",
+"1962",
+"1980",
+"1991"
+],
+"a": 1,
+"why": "Ameriški gospodarski embargo velja od leta 1962."
+},
+{
+"q": "Koliko časa je bilo zaprto letališče v Tripoliju?",
+"o": [
+"2 leti",
+"5 let",
+"Približno 12 let",
+"30 let"
+],
+"a": 2,
+"why": "Letališče so zaprli leta 2014 zaradi spopadov milic."
+}
+],
+"facts": [
+{
+"title": "Isaac Newton se je rodil na božič.",
+"text": "Newton se je rodil 25. decembra 1642 po julijanskem koledarju, ki ga je Anglija tedaj še uporabljala. Po današnjem, gregorijanskem koledarju je bil to 4. januar 1643. Rodil se je prezgodaj in tako majhen, da naj bi po besedah matere zlahka šel v litrski vrč."
+},
+{
+"title": "Božični otok je dobil ime po dnevu, ko so ga opazili.",
+"text": "Avstralski Božični otok v Indijskem oceanu je ime dobil, ker ga je kapitan William Mynors opazil na božični dan leta 1643. Danes je znan po selitvi več deset milijonov rdečih rakov, ki vsako leto preplavijo ceste na poti do morja, kamor odložijo jajčeca."
+},
+{
+"title": "Božična zvezda prihaja iz Mehike.",
+"text": "Rastlina, ki jo pozimi postavljamo na okna, raste v Mehiki kot do štiri metre visok grm. Rdeči deli niso cvetovi, ampak obarvani listi (brakteje); pravi cvetovi so drobni rumeni v sredini. Ime poinsettia ima po ameriškem diplomatu Joelu Poinsettu, ki jo je v 19. stoletju prinesel v ZDA."
+},
+{
+"title": "Sončna svetloba, ki jo vidiš, je stara več kot osem minut.",
+"text": "Sonce je od Zemlje oddaljeno okoli 150 milijonov kilometrov, svetloba pa potuje s hitrostjo okoli 300.000 km na sekundo. Zato potrebuje približno 8 minut in 20 sekund. Če bi Sonce nenadoma izginilo, bi to opazili šele čez osem minut."
+},
+{
+"title": "Koale imajo prstne odtise skoraj enake človeškim.",
+"text": "Odtisi koal so po obliki zank in vrtincev tako podobni našim, da jih je pod mikroskopom težko ločiti. Ker koale in ljudje nimamo bližnjega skupnega prednika, je to primer konvergentne evolucije: oboji potrebujemo odtise za trden oprijem, koale za plezanje in lupljenje evkaliptusovih listov."
+}
+],
+"onthisday": {
+"year": 1991,
+"title": "Božič, ko je izginila Sovjetska zveza",
+"img": {
+"file": "Flag of the Soviet Union.svg",
+"caption": "Zastava Sovjetske zveze, ki so jo 25. decembra 1991 zvečer zadnjič spustili s Kremlja.",
+"credit": "Wikimedia Commons",
+"license": "javna last"
+},
+"paras": [
+"Na božični večer leta 1991 je **Mihail Gorbačov** v kratkem televizijskem nagovoru odstopil kot predsednik Sovjetske zveze. Nekaj minut kasneje, ob 19.32 po moskovskem času, so z droga nad Kremljem zadnjič spustili rdečo zastavo s srpom in kladivom in namesto nje dvignili rusko trobojnico. Država, ki je 69 let pokrivala šestino kopnega sveta, je prenehala obstajati.",
+"Gorbačov je prišel na oblast leta 1985 z namenom, da sovjetski sistem reši, ne pa uniči. Uvedel je **glasnost** (odprtost, več svobode govora) in **perestrojko** (preoblikovanje gospodarstva). A ko so ljudje lahko govorili, so začeli zahtevati več: leta 1989 je padel Berlinski zid, sovjetske republike, od Baltika do Kavkaza, pa so razglašale neodvisnost.",
+"Avgusta 1991 so trdorojni komunisti poskusili z državnim udarom in Gorbačova zaprli na njegovi dači na Krimu. Udar je propadel v treh dneh, predvsem zaradi ljudi, ki so v Moskvi branili parlament, in Borisa Jelcina, ki je splezal na tank in pozval k uporu. A Gorbačov se je vrnil kot predsednik države, ki je ni bilo več mogoče rešiti. Decembra so voditelji Rusije, Ukrajine in Belorusije Sovjetsko zvezo razglasili za razpuščeno.",
+"Na Zahodu Gorbačova slavijo kot človeka, ki je brez vojne končal hladno vojno, v Rusiji pa ga mnogi krivijo za razpad. Putin je razpad Sovjetske zveze nekoč imenoval največjo geopolitično katastrofo stoletja, kar pomaga razumeti tudi današnjo vojno v Ukrajini."
+]
+},
+"psych": {
+"title": "Zakaj ti je ljuba omara, ki si jo sestavil sam",
+"concept": "Učinek IKEA",
+"paras": [
+"Leta 2011 so psihologi **Michael Norton**, **Daniel Mochon** in **Dan Ariely** prosili udeležence, naj sestavijo preprosto škatlo iz trgovine IKEA. Drugi so dobili že sestavljeno. Nato so morali povedati, koliko bi zanjo plačali. Tisti, ki so škatlo sestavili sami, so bili zanjo pripravljeni plačati opazno več, kot tisti, ki so dobili enako, a že sestavljeno.",
+"Podobno se je zgodilo pri origamiju: ljudje so svoje nerodne papirnate žerjave cenili skoraj tako visoko kot tiste, ki jih je zložil strokovnjak. Raziskovalci so pojav poimenovali **učinek IKEA** (nagnjenost, da bolj cenimo stvari, v katere smo vložili lastno delo). Pomembno je, da je delo uspešno: če škatle niso dokončali ali so jo razstavili, se je učinek izgubil.",
+"Na tem znanju gradijo tudi podjetja. Ko so v petdesetih letih v ZDA začeli prodajati mešanice za kolače, kjer si moral dodati le vodo, so se slabo prodajale. Ko so recept spremenili tako, da si moral dodati še sveže jajce, je prodaja menda poskočila. Gospodinje so občutile, da so kolač spekle same.",
+"Za vsakdan: kar ustvariš sam, ti bo dražje, pa naj bo to kosilo, projekt ali odnos. Pazi pa na drugo plat: zaradi istega učinka ljudje predolgo vztrajamo pri slabih idejah, samo zato ker so naše."
+]
+},
+"philo": {
+"title": "Kaj, če bi to počeli vsi?",
+"concept": "Kantov kategorični imperativ",
+"paras": [
+"Nemški filozof **Immanuel Kant** je vse življenje preživel v Königsbergu, takrat v Prusiji. Bil je tako reden, da so si po njegovem popoldanskem sprehodu baje nastavljali ure. A v glavi je bil revolucionar: hotel je najti pravilo morale, ki ne bi bilo odvisno od Boga, običajev ali posledic, ampak le od razuma.",
+"Leta 1785 ga je zapisal kot **kategorični imperativ** (brezpogojno zapoved, ki velja za vsakogar, ne glede na to, kaj si želi). V najbolj znani obliki pravi: ravnaj le po tistem načelu, za katerega lahko hkrati hočeš, da postane splošni zakon. Preprosto: preden nekaj narediš, se vprašaj, kaj bi bilo, če bi to počeli vsi.",
+"Kantov primer: si v stiski in si izposodiš denar z obljubo, da ga vrneš, čeprav veš, da ga ne boš mogel. Če bi tako počeli vsi, nihče več ne bi verjel nobeni obljubi in obljube sploh ne bi več obstajale. Pravilo se uniči samo, zato je laž napačna. Druga oblika imperativa pravi, da ljudi nikoli ne smemo uporabljati le kot sredstvo, ampak vedno tudi kot cilj sam po sebi.",
+"Kant je šel tako daleč, da je trdil, da ne smeš lagati niti morilcu, ki te vpraša, kje se skriva tvoj prijatelj. To je eden najbolj spornih zaključkov v zgodovini filozofije, a ravno zato o njem razpravljamo še danes."
+],
+"question": "Ali obstaja laž, ki je po tvoje moralno pravilna? In ali bi bil pripravljen, da bi v enaki situaciji lagali vsi?"
+},
+"finance": {
+"title": "Vsaka odločitev ima skrito ceno",
+"concept": "Strošek priložnosti",
+"paras": [
+"Ko se odločiš za eno stvar, se hkrati odpoveš vsem drugim, ki bi jih lahko izbral namesto nje. Vrednost najboljše od teh izgubljenih možnosti ekonomisti imenujejo **strošek priložnosti** (oportunitetni strošek). Ni ga na nobenem računu, zato ga pogosto spregledamo.",
+"Primer: nov telefon za 1.000 € ne stane le 1.000 €. Stane tudi tisto, kar bi s tem denarjem lahko naredil drugače: potovanje, tečaj, ali naložba, ki bi se, kot smo videli pri obrestnem obrestovanju, v desetletjih lahko večkrat povečala. Mladi ljudje, ki imajo pred sabo veliko let, imajo zato pri vsakem večjem nakupu še posebej visok strošek priložnosti.",
+"Isto velja za čas. Dve uri na dan na družbenih omrežjih sta v enem letu več kot 700 ur, kar je skoraj toliko kot polovica delovnega leta. Ne pomeni, da je to slabo, a pomaga, če veš, za kaj se odpoveduješ.",
+"Ekonomisti radi rečejo, da ni brezplačnega kosila. Tudi če kosilo dobiš zastonj, si zanj porabil čas, ki bi ga lahko uporabil drugače."
+],
+"tip": "Pred večjim nakupom se vprašaj: kaj je najboljša druga stvar, ki bi jo lahko naredil s tem denarjem? Če ti je ta bolj všeč, si dobil odgovor."
+},
+"hack": {
+"title": "Pravilo dveh minut",
+"area": "Navade in produktivnost",
+"paras": [
+"Ameriški svetovalec za produktivnost **David Allen** je v knjigi *Getting Things Done* predlagal preprosto pravilo: če nekaj traja manj kot dve minuti, naredi takoj. Pomij skodelico, odgovori na kratko sporočilo, pospravi jakno. Shranjevanje in spominjanje na drobne opravke porabi več energije kot opravki sami, in prav ti opravki se kopičijo v občutek kaosa.",
+"Pisatelj **James Clear** je pravilo prilagodil za gradnjo novih navad: vsako novo navado skrči tako, da se začne v dveh minutah. Namesto „vsak dan bom bral“ si zastavi „prebral bom eno stran“, namesto „tekel bom“ pa „obul bom superge“. Ideja je, da najprej utrdiš navado prihajanja, šele nato povečuješ obseg.",
+"**Zakaj deluje:** najtežji del je začetek. Ko enkrat začneš, nadaljuješ veliko laže (spomni se učinka Zeigarnikove iz prejšnjih številk). Če pa je cilj prevelik, ga preprosto preskočiš. Poskusi ga ob prvem dnevu novega leta, ki prihaja."
+]
+},
+"sport": [
+"Danes je v ligi NBA božični dan s petimi tekmami. Ob 18.00 začneta **San Antonio** in New York, vrhunec pa bo ob 23.00, ko Lakersi **Luke Dončića** gostijo Philadelphio in **LeBrona Jamesa**, ki se prvič po odhodu vrača v Los Angeles.",
+"Jutri sledi angleški Boxing Day: **Liverpool** gostuje pri Hullu ob 18.30. To je eden najbolj obiskanih nogometnih dni v letu.",
+"Božične tekme imajo dolgo tradicijo tudi v nogometu. V Angliji so do konca petdesetih let igrali celo na sam božični dan, nato pa so tekme zaradi praznika in prevoza prestavili na Boxing Day.",
+"Cedevita Olimpija in NK Olimpija sta na prazničnem premoru. Nogometaši Olimpije se vrnejo 31. januarja proti Bravu."
+],
+"games": [
+{
+"team": "Liverpool",
+"sport": "nogomet",
+"color": "#c8102e",
+"items": [
+{
+"date": "2026-12-26",
+"time": "18:30",
+"opp": "Hull City",
+"home": false,
+"comp": "Premier League"
+},
+{
+"date": "2026-12-30",
+"time": "21:15",
+"opp": "Aston Villa",
+"home": false,
+"comp": "Premier League"
+},
+{
+"date": "2027-01-02",
+"time": null,
+"opp": "Coventry City",
+"home": true,
+"comp": "Premier League"
+}
+]
+},
+{
+"team": "Barcelona",
+"sport": "nogomet",
+"color": "#a50044",
+"items": [
+{
+"date": "2027-01-02",
+"time": null,
+"opp": "Espanyol",
+"home": true,
+"comp": "La Liga"
+},
+{
+"date": "2027-01-10",
+"time": null,
+"opp": "Osasuna",
+"home": true,
+"comp": "La Liga"
+}
+],
+"note": "Do 2. januarja ima Barça božični premor."
+},
+{
+"team": "LA Lakers",
+"sport": "košarka",
+"color": "#552583",
+"items": [
+{
+"date": "2026-12-25",
+"time": "23:00",
+"opp": "Philadelphia 76ers",
+"home": true,
+"comp": "NBA, božična tekma"
+},
+{
+"date": "2026-12-28",
+"time": "03:00",
+"opp": "Memphis Grizzlies",
+"home": true,
+"comp": "NBA"
+},
+{
+"date": "2026-12-30",
+"time": "04:30",
+"opp": "Houston Rockets",
+"home": true,
+"comp": "NBA"
+}
+]
+},
+{
+"team": "San Antonio Spurs",
+"sport": "košarka",
+"color": "#8a8d8f",
+"items": [
+{
+"date": "2026-12-25",
+"time": "18:00",
+"opp": "New York Knicks",
+"home": false,
+"comp": "NBA, božična tekma"
+},
+{
+"date": "2026-12-28",
+"time": "02:00",
+"opp": "Atlanta Hawks",
+"home": true,
+"comp": "NBA"
+},
+{
+"date": "2026-12-30",
+"time": "02:00",
+"opp": "Memphis Grizzlies",
+"home": false,
+"comp": "NBA"
+}
+]
+},
+{
+"team": "Cedevita Olimpija",
+"sport": "košarka",
+"color": "#00843d",
+"items": [],
+"note": "Naslednjo tekmo (liga ABA po božiču) dodamo, ko bo potrjena."
+},
+{
+"team": "NK Olimpija",
+"sport": "nogomet",
+"color": "#00a650",
+"items": [
+{
+"date": "2027-01-31",
+"time": "14:00",
+"opp": "Bravo",
+"home": true,
+"comp": "Prva liga"
+}
+],
+"note": "Prva liga je na zimskem premoru."
+}
+],
+"word": {
+"word": "sprezzatura",
+"pron": "spre-tsa-TU-ra",
+"origin": "Italijanska beseda, ki jo je leta 1528 skoval Baldassare Castiglione v knjigi *Dvorjan*, priročniku o tem, kako naj se obnaša popoln renesančni plemič.",
+"meaning": "Spretnost, da nekaj težkega narediš tako lahkotno, kot da te ni stalo nobenega truda. Prikrita prizadevnost, ki je videti kot naravna nonšalantnost. Danes se pogosto uporablja v modi za videz, ki je skrbno sestavljen, a deluje mimogrede.",
+"example": "„Ta njegov razmršen, a popoln outfit? Čista sprezzatura, v resnici se je oblačil eno uro.“"
+},
+"sources": [
+{
+"label": "Reuters World News Summary, 25. 12.",
+"url": "https://www.devdiscourse.com/article/international/4025822-reuters-world-news-summary"
+},
+{
+"label": "Reuters: vesoljski sprehod na ISS",
+"url": "https://www.devdiscourse.com/article/international/4025827-astronauts-conduct-6-hour-spacewalk-in-bid-to-repair-critical-space-station-cooling-system"
+},
+{
+"label": "Reuters World News Summary, 24. 12.",
+"url": "https://www.devdiscourse.com/article/international/4025379-reuters-world-news-summary"
+},
+{
+"label": "NBA: božični spored",
+"url": "https://www.nba.com/news/nba-on-christmas-day-schedule-2026-27"
+}
+]
+},
+{
 "date": "2026-12-24",
 "headline": "Božično premirje po noči raket",
 "lede": "Rusija je tik pred začetkom božičnega premirja izstrelila več kot 80 raket na Ukrajino, ZDA in Kitajska podaljšujeta trgovinsko premirje, v Srbiji pa študentje sestavljajo vlado. Plus: zakaj nas novo darilo ne osreči za dolgo, in kaj je bilo, ko so vojaki leta 1914 nehali streljati.",
