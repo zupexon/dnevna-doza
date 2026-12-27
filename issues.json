@@ -1,5 +1,372 @@
 [
 {
+"date": "2026-12-27",
+"headline": "Južna Koreja bo gradila jedrsko podmornico",
+"lede": "Seul napoveduje začetek gradnje podmornice na jedrski pogon, Ekvador je prizadel smrtonosen plaz, Srbija in Bangladeš pa sta pred napetimi dnevi. Liverpool je v Hullu le remiziral. Za učenje: Dunning-Krugerjev učinek, Camusov Sizif in Darwinova plovba.",
+"world": [
+{
+"title": "Južna Koreja začenja z jedrsko podmornico",
+"img": {
+"file": "Flag of South Korea.svg",
+"caption": "Zastava Južne Koreje.",
+"credit": "Wikimedia Commons",
+"license": "javna last"
+},
+"paras": [
+"Južnokorejski predsednik **Lee Jae Myung** je v soboto napovedal, da bo Seul kmalu začel graditi podmornico na jedrski pogon, hkrati pa se z Washingtonom še pogaja o dobavi jedrskega goriva zanjo.",
+"Pomembno je razlikovati: podmornica na **jedrski pogon** ni isto kot podmornica z jedrskim orožjem. Gre za podmornico, ki jo poganja majhen jedrski reaktor namesto dizelskih motorjev in baterij. Prednost je ogromna: navadna podmornica mora vsakih nekaj dni na površje ali blizu nje, da napolni baterije, jedrska pa lahko ostane pod vodo mesece, omejuje jo le hrana za posadko. Takšne podmornice imajo zdaj le ZDA, Rusija, Kitajska, Velika Britanija, Francija in Indija.",
+"Zakaj potrebuje gorivo od Američanov? Južna Koreja je s sporazumom z ZDA zavezana, da sama ne bogati urana in ne predeluje izrabljenega goriva, saj bi to lahko odprlo pot do atomske bombe. ZDA so lani jeseni privolile, da Seul gradi takšne podmornice, podrobnosti o gorivu pa še niso dogovorjene. Glavni razlog za projekt je Severna Koreja, ki razvija svoje podmornice in rakete, v ozadju pa tudi vse močnejša kitajska mornarica."
+]
+},
+{
+"title": "Plazovi v Ekvadorju zahtevali 17 življenj",
+"img": {
+"file": "Flag of Ecuador.svg",
+"caption": "Zastava Ekvadorja.",
+"credit": "Wikimedia Commons",
+"license": "javna last"
+},
+"paras": [
+"V Ekvadorju so močni nalivi sprožili zemeljske plazove, v katerih je umrlo najmanj 17 ljudi, poroča agencija Reuters.",
+"Ekvador leži na ekvatorju (od tod tudi ime) in ga po sredini prečkajo Andi, gorovje z vulkani in zelo strmimi pobočji, na katerih so zgrajene vasi in deli mest, tudi prestolnice Quito. Ko se tla ob deževju napojijo z vodo, postanejo težja in izgubijo oprijem, zato zdrsnejo. Nevarnost povečujejo krčenje gozdov, katerih korenine sicer držijo zemljo skupaj, in gradnja na pobočjih brez ustreznih podpornih zidov.",
+"Plazovi so v Ekvadorju žal pogosti. Marca 2023 je plaz v kraju Alausí zasul več deset hiš, takrat je umrlo več kot 60 ljudi."
+]
+},
+{
+"title": "Srbija voli novega predsednika",
+"img": {
+"file": "Flag of Serbia.svg",
+"caption": "Zastava Srbije.",
+"credit": "Wikimedia Commons",
+"license": "javna last"
+},
+"paras": [
+"Srbija je tik pred predsedniškimi volitvami, ki bi lahko zaključile politični preobrat. Kot smo pisali, je študentsko gibanje oktobra zmagalo na parlamentarnih volitvah, njegov kandidat za predsednika, profesor kemije **Radomir Saičić**, pa velja za favorita.",
+"Gibanje je zraslo iz tragedije: novembra 2024 se je na železniški postaji v Novem Sadu zrušil betonski nadstrešek in ubil 16 ljudi. Postaja je bila malo pred tem obnovljena, ljudje pa so za nesrečo krivili korupcijo pri javnih naročilih. Študenti so začeli z blokadami fakultet in shodi, ki so prerasli v največje proteste v Srbiji po letu 2000, ko je padel Slobodan Milošević.",
+"Če Saičić zmaga, bo nova oblast pred težko nalogo: obljublja boj proti korupciji in pot v EU, hkrati pa mora ohraniti odnose z Rusijo, od katere je Srbija odvisna pri plinu."
+]
+},
+{
+"title": "Hasina se v ponedeljek vrača domov",
+"img": {
+"file": "Flag of Bangladesh.svg",
+"caption": "Zastava Bangladeša.",
+"credit": "Wikimedia Commons",
+"license": "javna last"
+},
+"paras": [
+"Bangladeš se pripravlja na ponedeljek, ko se namerava nekdanja premierka **Šejk Hasina** po kopnem vrniti iz Indije. Doma jo čaka smrtna obsodba, ki ji jo je novembra 2025 v odsotnosti izreklo posebno sodišče zaradi nasilja nad protestniki leta 2024.",
+"Zakaj bi se nekdo vrnil v državo, kjer mu grozi takšna kazen? Njena stranka Avami liga trdi, da je bila sodba politična in da ima Hasina še vedno veliko podpornikov. Prehodna vlada, ki jo vodi nobelovec **Muhammad Yunus** (ekonomist, znan po mikrokreditih za revne), pa jo ima za glavno odgovorno za smrt več sto ljudi. Mnogi se bojijo, da bi njena vrnitev lahko sprožila spopade med podporniki in nasprotniki."
+]
+},
+{
+"title": "Po premirju: kaj sledi v Ukrajini",
+"img": {
+"file": "Flag of Ukraine.svg",
+"caption": "Zastava Ukrajine.",
+"credit": "Wikimedia Commons",
+"license": "javna last"
+},
+"paras": [
+"Po koncu 48-urnega božičnega premirja in raketah na Kijev se pogled obrača k naslednjima napovedanima premoroma: od 31. decembra do 2. januarja ter od 6. do 8. januarja, ko pravoslavni kristjani praznujejo božič (po starem, julijanskem koledarju, ki za našim zaostaja 13 dni).",
+"Kratka premirja so diplomatom pomembna kot preizkus zaupanja: če obe strani spoštujeta vsaj prepoved velikih napadov, je to znak, da bi lahko bilo mogoče daljše premirje. Kremelj je podaljšanje za zdaj zavrnil, Kijev pa trdi, da Rusija premore izrablja za premikanje enot."
+]
+}
+],
+"quiz": [
+{
+"q": "Kaj pomeni, da ima podmornica jedrski pogon?",
+"o": [
+"Nosi jedrske rakete",
+"Poganja jo jedrski reaktor",
+"Je iz jedrsko odpornega jekla",
+"Lovi druge jedrske podmornice"
+],
+"a": 1,
+"why": "Poganja jo reaktor, zato lahko ostane pod vodo mesece."
+},
+{
+"q": "Koliko ljudi je po zadnjih podatkih umrlo v plazovih v Ekvadorju?",
+"o": [
+"7",
+"17",
+"70",
+"170"
+],
+"a": 1,
+"why": "Reuters poroča o najmanj 17 mrtvih."
+},
+{
+"q": "Kaj je sprožilo študentske proteste v Srbiji?",
+"o": [
+"Zvišanje šolnin",
+"Zrušenje nadstreška v Novem Sadu",
+"Volilna prevara",
+"Vojna na Kosovu"
+],
+"a": 1,
+"why": "Novembra 2024 je nadstrešek na postaji ubil 16 ljudi."
+},
+{
+"q": "Kdo vodi prehodno vlado v Bangladešu?",
+"o": [
+"Šejk Hasina",
+"Khaleda Zia",
+"Muhammad Yunus",
+"Narendra Modi"
+],
+"a": 2,
+"why": "Nobelovec Muhammad Yunus."
+},
+{
+"q": "Za koliko dni zaostaja julijanski koledar?",
+"o": [
+"7",
+"10",
+"13",
+"30"
+],
+"a": 2,
+"why": "Zato je pravoslavni božič 7. januarja."
+}
+],
+"facts": [
+{
+"title": "Morski psi so starejši od dreves.",
+"text": "Prvi morski psi so se pojavili pred okoli 450 milijoni let, prva prava drevesa pa pred okoli 385 milijoni let. Morski psi so torej plavali po oceanih desetine milijonov let, preden je kopno pokril prvi gozd. Preživeli so tudi pet velikih izumrtij, vključno s tistim, ki je pokončalo dinozavre."
+},
+{
+"title": "Eifflov stolp je poleti višji.",
+"text": "Železo se pri segrevanju razteza. Eifflov stolp je iz okoli 7.300 ton kovanega železa, in ko ga poletno sonce segreje, zraste za okoli 15 centimetrov. Ker sonce segreva le eno stran, se vrh celo rahlo nagne stran od sonca."
+},
+{
+"title": "Lenivci zadržijo dih do 40 minut.",
+"text": "Lenivci so presenetljivo dobri plavalci. Upočasnijo bitje srca bolj kot delfini in lahko ostanejo pod vodo do 40 minut. Njihova počasnost na kopnem je posledica prehrane iz listov, ki dajejo zelo malo energije, zato varčujejo z vsakim gibom."
+},
+{
+"title": "Vrh Everesta je bil nekoč morsko dno.",
+"text": "Na vrhu Everesta so našli fosile školjk in drugih morskih živali. Pred okoli 50 milijoni let se je indijska tektonska plošča zaletela v azijsko in sedimente nekdanjega morja Tetis dvignila več kot osem kilometrov visoko. Himalaja še vedno raste, za nekaj milimetrov na leto."
+},
+{
+"title": "Vroča voda včasih zmrzne hitreje kot hladna.",
+"text": "Pojav se imenuje **Mpembov učinek**, po tanzanijskem dijaku Erastu Mpembi, ki ga je opazil leta 1963 pri izdelavi sladoleda. Možne razlage so hitrejše izhlapevanje vroče vode (je je manj), drugačno kroženje toplote in raztopljeni plini. Znanstveniki se še danes prepirajo, kdaj in zakaj se zgodi, saj ga ni enostavno ponoviti."
+}
+],
+"onthisday": {
+"year": 1831,
+"title": "Plovba, ki je spremenila biologijo",
+"img": {
+"file": "Charles Darwin 01.jpg",
+"caption": "Charles Darwin, kakršen je bil pozneje v življenju.",
+"credit": "Wikimedia Commons",
+"license": "javna last"
+},
+"paras": [
+"Na današnji dan leta 1831 je iz Plymoutha v Angliji izplula majhna vojaška ladja **HMS Beagle**. Na krovu je bil 22-letni Charles Darwin, ki je opustil študij medicine in nato študiral teologijo, saj naj bi postal duhovnik. Na ladjo je prišel kot spremljevalec kapitana Roberta FitzRoya in naravoslovec brez plačila.",
+"Plovba naj bi trajala dve leti, trajala pa je skoraj pet. Beagle je meril obale Južne Amerike, Darwin pa je hodil po kopnem, zbiral fosile, kamnine, rastline in živali. Najbolj znan je postanek na **Galapaških otokih** leta 1835, kjer je opazil, da se ptice ščinkavci na različnih otokih razlikujejo po obliki kljuna.",
+"Šele po vrnitvi je doma ugotovil, kaj to pomeni: vrste niso nespremenljive, ampak se skozi generacije prilagajajo okolju. Tiste, ki so bolje prilagojene, preživijo in imajo več potomcev. To je **naravni izbor**. Darwin je idejo razvijal več kot 20 let in knjigo *O nastanku vrst* objavil šele leta 1859, ko mu je podobno teorijo poslal mladi naravoslovec Alfred Russel Wallace in ga prisilil, da pohiti."
+]
+},
+"psych": {
+"title": "Zakaj najbolj prepričani pogosto vedo najmanj",
+"concept": "Dunning-Krugerjev učinek",
+"paras": [
+"Leta 1995 je v Pittsburghu moški oropal dve banki pri belem dnevu, brez maske. Ko so ga prijeli, je bil šokiran: obraz si je namazal z limoninim sokom, ker je bil prepričan, da ga bo to naredilo nevidnega za kamere. Zgodba je navdihnila psihologa **Davida Dunninga** in **Justina Krugerja** z univerze Cornell.",
+"Leta 1999 sta študente testirala iz logike, slovnice in humorja ter jih vprašala, kako dobro mislijo, da so se odrezali. Tisti z najslabšimi rezultati so svoje znanje močno precenili: bili so med najslabšo četrtino, sami pa so se uvrstili nad povprečje. Razlaga je zanimiva: za to, da prepoznaš, da nekaj delaš slabo, potrebuješ isto znanje, kot ga potrebuješ, da to delaš dobro. Kdor ne zna slovnice, ne vidi svojih napak.",
+"Drugi del učinka se omenja redkeje: najboljši so se pogosto rahlo podcenili, ker so mislili, da je drugim enako lahko kot njim. Nekateri sodobni statistiki opozarjajo, da je del učinka lahko tudi statistični artefakt, a osnovna misel ostaja uporabna.",
+"Za vsakdan: ko si pri neki novi stvari zelo prepričan, na primer po prvem video posnetku o vlaganju ali po enem treningu, je to lahko znak, da še ne veš, česa ne veš. Dober test je vprašati nekoga, ki se na področje res spozna."
+]
+},
+"philo": {
+"title": "Je treba Sizifa predstavljati srečnega?",
+"concept": "Absurd pri Camusu",
+"paras": [
+"V grški mitologiji so bogovi kralja **Sizifa** kaznovali tako, da je moral večno valiti težko skalo na vrh hriba. Ko je prišel na vrh, se je skala vsakič skotalila nazaj, in moral je začeti znova. Za vedno.",
+"Francoski pisatelj **Albert Camus** je leta 1942 v eseju *Mit o Sizifu* zgodbo uporabil kot sliko človeškega življenja. Ljudje iščemo smisel, svet pa nam ga ne da; vesolje je do nas tiho in brezbrižno. Temu trku med našo potrebo po smislu in molkom sveta je rekel **absurd**. Camus je trdil, da je osnovno filozofsko vprašanje, ali je življenje kljub temu vredno živeti.",
+"Njegov odgovor je bil da, in to brez tolažbe vere ali upanja na posmrtno življenje. Absurda ne smemo zanikati, ampak se mu upreti tako, da živimo polno in zavestno. Sizif, ki ve, da je njegov trud brez cilja, pa ga vseeno sprejme kot svojega, je po Camusu svoboden. Zato je esej končal s slavnim stavkom, da si moramo Sizifa predstavljati srečnega.",
+"Camus je za svoje delo leta 1957 prejel Nobelovo nagrado za književnost, star komaj 44 let."
+],
+"question": "Ali lahko v nečem uživaš, četudi veš, da ne vodi nikamor? Kaj je v tvojem življenju tvoja skala?"
+},
+"finance": {
+"title": "Vsak mesec isti znesek, ne glede na ceno",
+"concept": "Povprečenje stroškov (DCA)",
+"paras": [
+"Ena največjih skušnjav vlagateljev je čakati na pravi trenutek: kupiti, ko je cena najnižja, in prodati, ko je najvišja. Težava je, da tega nihče ne zna zanesljivo napovedati, niti poklicni upravljavci skladov. Rešitev, ki jo pogosto priporočajo začetnikom, je **povprečenje stroškov** (angl. *dollar-cost averaging*, DCA): vsak mesec vložiš enak znesek, ne glede na to, ali trg raste ali pada.",
+"Kako to deluje? Če vsak mesec kupiš delež sklada za 100 €, dobiš ob nizkih cenah več deležev, ob visokih pa manj. Povprečna cena, ki jo plačaš na delež, je tako nižja od povprečja cen v tem obdobju. Recimo: en mesec stane delež 10 €, drugi 5 €. Kupiš 10 in nato 20 deležev, skupaj 30 za 200 €, kar je 6,67 € na delež, čeprav je bila povprečna cena 7,50 €.",
+"Raziskave kažejo, da je vložiti večji znesek naenkrat na dolgi rok v povprečju nekoliko donosneje, ker trgi večino časa rastejo. Povprečenje pa ima veliko psihološko prednost: odvzame ti odločanje in strah, da boš kupil ravno pred padcem. In ker večina ljudi tako ali tako vlaga iz mesečne plače, je to naravna pot."
+],
+"tip": "Nastavi trajni nalog na dan po plači, da vlaganje poteka samodejno, preden denar zapraviš."
+},
+"hack": {
+"title": "Spanje je res lepotno",
+"area": "Videz in zdravje",
+"paras": [
+"Izraz lepotno spanje ni le pregovor. Leta 2010 so švedski raziskovalci v reviji *BMJ* fotografirali 23 ljudi enkrat po normalnem spancu in enkrat po neprespani noči. Neodvisni ocenjevalci, ki niso vedeli, katera slika je katera, so neprespane ocenili kot manj privlačne, manj zdrave in bolj utrujene.",
+"Med globokim spancem telo izloča **rastni hormon**, ki pomaga obnavljati tkiva, tudi kožo. Ob pomanjkanju spanja se zviša **kortizol** (stresni hormon), ki lahko razgrajuje kolagen in povzroča vnetja, ki se poznajo kot akne ali rdečica. Pod očmi se nabere tekočina, temni kolobarji pa so bolj vidni, ker je koža bledejša.",
+"**Kako:** odrasli potrebujejo 7 do 9 ur. Uro pred spanjem ugasni zaslone ali jih vsaj zatemni, spalnica naj bo hladna (okoli 18 °C) in temna, kofein pa si privošči le do zgodnjega popoldneva, saj v telesu ostane več ur."
+]
+},
+"sport": [
+"**Liverpool** je na Boxing Day v Hullu le remiziral, 1:1. Rdeči so imeli 69 odstotkov posesti in povedli tik pred polčasom z golom **Alexisa Mac Allistra** po podaji Szoboszlaija, a je v 60. minuti izenačil branilec John Egan.",
+"Liverpool že v sredo, 30. decembra, ob 21.15 gostuje pri Aston Villi, kar bo eden težjih izzivov prazničnega niza.",
+"**Lakersi** z Dončićem nocoj (ob 3.00 po našem času) gostijo Memphis in skušajo pozabiti poraz z Denverjem. Spursi ob 2.00 doma igrajo proti Atlanti.",
+"V kriketu poteka tretji test med Avstralijo in Novo Zelandijo, ki ga ovira dež: Avstralija je bila pri 81 tekih in treh izpadlih udarjalcih."
+],
+"games": [
+{
+"team": "Liverpool",
+"sport": "nogomet",
+"color": "#c8102e",
+"items": [
+{
+"date": "2026-12-30",
+"time": "21:15",
+"opp": "Aston Villa",
+"home": false,
+"comp": "Premier League"
+},
+{
+"date": "2027-01-02",
+"time": null,
+"opp": "Coventry City",
+"home": true,
+"comp": "Premier League"
+}
+]
+},
+{
+"team": "Barcelona",
+"sport": "nogomet",
+"color": "#a50044",
+"items": [
+{
+"date": "2027-01-02",
+"time": null,
+"opp": "Espanyol",
+"home": true,
+"comp": "La Liga"
+},
+{
+"date": "2027-01-10",
+"time": null,
+"opp": "Osasuna",
+"home": true,
+"comp": "La Liga"
+}
+],
+"note": "Do 2. januarja ima Barça božični premor."
+},
+{
+"team": "LA Lakers",
+"sport": "košarka",
+"color": "#552583",
+"items": [
+{
+"date": "2026-12-28",
+"time": "03:00",
+"opp": "Memphis Grizzlies",
+"home": true,
+"comp": "NBA"
+},
+{
+"date": "2026-12-30",
+"time": "04:30",
+"opp": "Houston Rockets",
+"home": true,
+"comp": "NBA"
+},
+{
+"date": "2027-01-01",
+"time": "02:00",
+"opp": "New Orleans Pelicans",
+"home": false,
+"comp": "NBA"
+},
+{
+"date": "2027-01-03",
+"time": "02:00",
+"opp": "Chicago Bulls",
+"home": false,
+"comp": "NBA"
+}
+]
+},
+{
+"team": "San Antonio Spurs",
+"sport": "košarka",
+"color": "#8a8d8f",
+"items": [
+{
+"date": "2026-12-28",
+"time": "02:00",
+"opp": "Atlanta Hawks",
+"home": true,
+"comp": "NBA"
+},
+{
+"date": "2026-12-30",
+"time": "02:00",
+"opp": "Memphis Grizzlies",
+"home": false,
+"comp": "NBA"
+}
+]
+},
+{
+"team": "Cedevita Olimpija",
+"sport": "košarka",
+"color": "#00843d",
+"items": [],
+"note": "Naslednjo tekmo (liga ABA po božiču) dodamo, ko bo potrjena."
+},
+{
+"team": "NK Olimpija",
+"sport": "nogomet",
+"color": "#00a650",
+"items": [
+{
+"date": "2027-01-31",
+"time": "14:00",
+"opp": "Bravo",
+"home": true,
+"comp": "Prva liga"
+}
+],
+"note": "Prva liga je na zimskem premoru."
+}
+],
+"word": {
+"word": "akrazija",
+"pron": "a-KRA-zi-ja",
+"origin": "Iz grškega *akrasia*, kar pomeni brez moči oziroma brez obvladovanja. O njej sta razpravljala že Sokrat in Aristotel.",
+"meaning": "Ravnanje proti lastni boljši presoji: veš, kaj bi moral narediti, pa vseeno narediš nekaj drugega. Šibkost volje.",
+"example": "„Vem, da bi se moral učiti, pa že tretjo uro gledam posnetke. Čista akrazija.“"
+},
+"sources": [
+{
+"label": "Reuters: Južna Koreja in jedrska podmornica",
+"url": "https://www.devdiscourse.com/article/international/4025943-south-korea-to-begin-work-on-nuclear-powered-submarine-seeks-us-fuel"
+},
+{
+"label": "Reuters: plazovi v Ekvadorju",
+"url": "https://www.devdiscourse.com/article/international/4025942-ecuador-landslides-triggered-by-heavy-rains-kill-17"
+},
+{
+"label": "Reuters World News Summary, 26. 12.",
+"url": "https://www.devdiscourse.com/article/international/4025928-reuters-world-news-summary"
+},
+{
+"label": "theScore: Hull – Liverpool",
+"url": "https://www.thescore.com/epl/event/98428"
+},
+{
+"label": "Reuters: kriket Avstralija – Nova Zelandija",
+"url": "https://www.devdiscourse.com/article/international/4025944-cricket-australia-81-3-v-new-zealand-in-rain-hit-third-test"
+}
+]
+},
+{
 "date": "2026-12-26",
 "headline": "Premirje se je končalo z raketami na Kijev",
 "lede": "Komaj se je izteklo božično premirje, so na Kijev spet padle rakete. Ob Kubi pluje ameriška vojaška ladja, Finska je sestrelila verjetno rusko raketo, Srbija gre na predsedniške volitve, Šejk Hasina pa se vrača v Bangladeš. Plus: zakaj lepim ljudem verjamemo več in Pascalova stava.",
