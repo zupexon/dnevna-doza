@@ -1,5 +1,365 @@
 [
 {
+"date": "2027-01-02",
+"headline": "ZDA so bombardirale Havano, Kuba noče poklekniti",
+"lede": "Prvi ameriški vojaški napad na Kubo po letu 1961 je zaznamoval konec leta. Trump razmišlja o novih napadih na Iran, Rusija in Ukrajina sta izvedli največjo izmenjavo ujetnikov, Hasino pa so zavrnili na meji. Za novo leto: učinek novega začetka, Heraklitova reka in Luna 1.",
+"world": [
+{
+"title": "Ameriške bombe na ladjedelnico v Havani",
+"img": {
+"file": "Flag of Cuba.svg",
+"caption": "Zastava Kube.",
+"credit": "Wikimedia Commons",
+"license": "javna last"
+},
+"paras": [
+"V ponedeljek, 28. decembra, so ZDA napadle pomorsko ladjedelnico v Havani. Gre za prvi neposredni ameriški vojaški napad na Kubo po neuspeli invaziji v **Prašičjem zalivu** leta 1961, ko je CIA izurila kubanske izgnance, da bi strmoglavili Fidela Castra, a so jih v treh dneh premagali.",
+"Trump je dejal, da so bili v ladjedelnici droni in torpeda, ki ogrožajo ZDA, in da Kuba izdeluje „zelo močno“ orožje z novo tehnologijo, ki bi „lahko bilo iransko“. Kubanski predsednik **Miguel Díaz-Canel** trdi, da so bile nekatere zadete stavbe tovarne gospodinjskih aparatov. Na radiu Rebelde je dejal, da Kuba „ne bo pokleknila pred imperijem“, hkrati pa poziva k „spoštljivemu dialogu“. Trump pravi, da zunanji minister Rubio vodi „izjemno dobre pogovore“ z neimenovanimi ljudmi v Havani, in ne izključuje novih napadov, saj pričakuje konec komunistične vlade.",
+"Napad sta v ZN obsodili Kitajska in Rusija, kritična je bila tudi Velika Britanija, papež Leon XIV. pa je pozval k spoštovanju suverenosti (pravice države, da sama odloča o sebi). V Havani so se kavarne in tržnice spet odprle, a na ulicah so oklepna vozila in protiletalski topovi. Po podatkih kubanskih skupin za človekove pravice so od napada pridržali najmanj sedem opozicijskih aktivistov."
+]
+},
+{
+"title": "Iran: nova nevarnost napada, nafta dražja",
+"img": {
+"file": "Flag of Iran.svg",
+"caption": "Zastava Irana.",
+"credit": "Wikimedia Commons",
+"license": "javna last"
+},
+"paras": [
+"Po poročanju New York Timesa Trump razmišlja o novem valu velikih napadov na Iran, izraelska vojska je v stanju pripravljenosti. Iranski zunanji minister Abas Arakči je dejal, da je Iran „pripravljen na vojno“. Velika Britanija je začasno umaknila osebje iz veleposlaništva v Teheranu, Trump pa je zatrdil, da „nič ni neposredno načrtovano“.",
+"Trg se je odzval takoj: cena nafte Brent (evropska referenčna nafta, po kateri se določa cena večine nafte na svetu) je poskočila za več kot 6 odstotkov na okoli 90 dolarjev za sod. Razlog je **Hormuška ožina**, ozek prehod med Iranom in Arabskim polotokom, skozi katerega pluje okoli petina svetovne nafte. Vsaka vojna z Iranom grozi, da bi bila zaprta, kar bi se hitro poznalo tudi pri cenah goriva v Sloveniji.",
+"Napetosti se kažejo tudi drugje: jemenski Hutijevci, ki jih podpira Iran, so z raketami in droni napadli savdsko prestolnico Rijad, kjer naj bi bilo več deset mrtvih in ranjenih."
+]
+},
+{
+"title": "Največja izmenjava ujetnikov v vojni",
+"img": {
+"file": "Flag of Ukraine.svg",
+"caption": "Zastava Ukrajine.",
+"credit": "Wikimedia Commons",
+"license": "javna last"
+},
+"paras": [
+"Rusija in Ukrajina sta med novoletnim premirjem izpustili vsaka po 350 ujetnikov, kar je zaključek največje izmenjave v vojni. Premirje je večinoma zdržalo, čeprav si strani očitata kršitve; v Harkovu je ruski dron med premorom ubil otroka. Ukrajina se zdaj sooča z obsežnimi izpadi elektrike in grožnjo novih napadov, naslednje premirje pa je napovedano za pravoslavni božič od 6. do 8. januarja.",
+"Razjasnila se je tudi zgodba, o kateri smo pisali pred božičem: Putin je finskemu predsedniku **Alexandru Stubbu** povedal, da je ruska manevrirna raketa v finski zračni prostor zašla zaradi okvare. Kasneje je dodal, da lahko takšna raketa nosi jedrsko bojno glavo, kar so na Zahodu razumeli kot prikrito grožnjo."
+]
+},
+{
+"title": "Hasino zavrnili na meji",
+"img": {
+"file": "Flag of Bangladesh.svg",
+"caption": "Zastava Bangladeša.",
+"credit": "Wikimedia Commons",
+"license": "javna last"
+},
+"paras": [
+"Šejk Hasina je 28. decembra res prišla na mejni prehod Petrapole na indijski strani meje in zahtevala vstop v Bangladeš. Bangladeška mejna straža je ni spustila v državo, a je tudi ni aretirala, čeprav je vlada prej grozila, da jo bo prijela takoj. Razloga niso pojasnili, Hasina pa se je vrnila v Indijo.",
+"Zakaj je ne bi aretirali, ko pa je obsojena na smrt in so od Indije zahtevali njeno izročitev? Komentatorji menijo, da vlada stranke **BNP** (Bangladeške nacionalistične stranke, večne tekmice Hasinine Avami lige) raje vidi, da Hasina ostane v tujini. Njen proces in morebitna usmrtitev bi jo lahko spremenila v mučenico in znova oživila njeno stranko. Popravek k prejšnjima številkama: državo ne vodi več prehodna vlada Muhammada Yunusa, ampak vlada BNP."
+]
+},
+{
+"title": "Britanija prepovedala cigarete celi generaciji",
+"img": {
+"file": "Flag of the United Kingdom.svg",
+"caption": "Zastava Združenega kraljestva.",
+"credit": "Wikimedia Commons",
+"license": "javna last"
+},
+"paras": [
+"S 1. januarjem je v Veliki Britaniji začel veljati zakon, ki prepoveduje prodajo tobaka vsem, ki so rojeni 1. januarja 2009 ali pozneje. Ker se letnica ne bo spreminjala, ti ljudje nikoli ne bodo smeli legalno kupiti cigaret, niti pri 40 ali 70 letih. Temu pravimo **generacijska prepoved**. Britanija je po poročanju druga država s takšnim ukrepom, prva so bili Maldivi.",
+"Ideja je, da se kajenje postopoma izkorenini: starejši kadilci ne izgubijo pravice, nove generacije pa se s tobakom sploh ne bi smele srečati. Kritiki pravijo, da bo zakon spodbudil črni trg in da posega v svobodo odraslih. Nova Zelandija je podoben zakon sprejela leta 2022, a ga je nova vlada že naslednje leto razveljavila, še preden je začel veljati.",
+"Na novoletni dan so se v švicarskem Crans-Montani spominjali obletnice požara v baru, v katerem je na silvestrovo pred enim letom umrlo 41 ljudi. Preiskava še poteka."
+]
+}
+],
+"quiz": [
+{
+"q": "Kdaj so ZDA pred tem nazadnje neposredno vojaško napadle Kubo?",
+"o": [
+"1898",
+"1961",
+"1983",
+"2003"
+],
+"a": 1,
+"why": "Leta 1961 v Prašičjem zalivu."
+},
+{
+"q": "Na koliko dolarjev za sod je poskočila nafta Brent?",
+"o": [
+"Okoli 60",
+"Okoli 75",
+"Okoli 90",
+"Okoli 120"
+],
+"a": 2,
+"why": "Po več kot 6-odstotni rasti na okoli 90 dolarjev."
+},
+{
+"q": "Koliko ujetnikov je izpustila vsaka stran?",
+"o": [
+"50",
+"150",
+"350",
+"1000"
+],
+"a": 2,
+"why": "Vsaka po 350, največja izmenjava v vojni."
+},
+{
+"q": "Kaj se je zgodilo s Hasino na meji?",
+"o": [
+"Aretirali so jo",
+"Prestopila je mejo",
+"Zavrnili so ji vstop",
+"Pobegnila je v Nepal"
+],
+"a": 2,
+"why": "Mejna straža je ni spustila v državo in je ni aretirala."
+},
+{
+"q": "Komu je v Britaniji zdaj za vedno prepovedan nakup tobaka?",
+"o": [
+"Vsem pod 21",
+"Rojenim od 1. 1. 2009",
+"Vsem ženskam",
+"Rojenim pred 1980"
+],
+"a": 1,
+"why": "Generacijska prepoved velja za rojene 1. januarja 2009 ali pozneje."
+}
+],
+"facts": [
+{
+"title": "Januar je dobil ime po bogu z dvema obrazoma.",
+"text": "Rimski bog **Janus** je bil bog vrat, prehodov in začetkov. Upodabljali so ga z dvema obrazoma, eden je gledal nazaj v preteklost, drugi naprej v prihodnost. Zato je mesec, ko se eno leto konča in drugo začne, dobil ime po njem. Angleška beseda *janitor* (hišnik, čuvaj vrat) ima isti izvor."
+},
+{
+"title": "Prav zdaj smo najbližje Soncu.",
+"text": "Zemlja okoli Sonca ne kroži v popolnem krogu, ampak v rahli elipsi. Najbližje Soncu, v točki **perihelij**, je vsako leto okoli 3. januarja, takrat je okoli 5 milijonov kilometrov bližje kot v začetku julija. Zima na severni polobli torej ni posledica oddaljenosti, ampak nagiba Zemljine osi, zaradi katerega sončni žarki padajo na nas pod ostrejšim kotom."
+},
+{
+"title": "Rimljani so leto začeli marca.",
+"text": "Najstarejši rimski koledar je imel le deset mesecev in se je začel marca. Zato *september* pomeni sedmi (iz *septem*), *oktober* osmi, *november* deveti in *december* deseti mesec. Januar in februar so dodali pozneje, 1. januar pa je za začetek leta postal leta 153 pr. n. št., ko so takrat nastopili konzuli."
+},
+{
+"title": "Astronavti vidijo 16 sončnih vzhodov na dan.",
+"text": "Mednarodna vesoljska postaja obkroži Zemljo približno vsakih 90 minut s hitrostjo okoli 28.000 km/h. V 24 urah tako doživi okoli 16 sončnih vzhodov in zahodov. Zato astronavti živijo po uri Greenwich, okna zatemnijo in si urnik spanja nastavijo umetno."
+},
+{
+"title": "Rak bogomolka vidi barve, ki si jih ne moremo predstavljati.",
+"text": "Ljudje imamo v očesu tri vrste čepnic za barve, rak bogomolka pa od 12 do 16, vključno z ultravijoličnimi in takimi za polarizirano svetlobo. Presenetljivo pa raziskave kažejo, da slabše ločuje podobne odtenke kot mi: njegove oči verjetno barve prepoznajo hitro, brez primerjanja, kar mu pomaga pri bliskovitem lovu."
+}
+],
+"onthisday": {
+"year": 1959,
+"title": "Prva ladja, ki je ušla Zemlji",
+"img": {
+"file": "Flag of the Soviet Union.svg",
+"caption": "Zastava Sovjetske zveze.",
+"credit": "Wikimedia Commons",
+"license": "javna last"
+},
+"paras": [
+"Na današnji dan leta 1959 je iz Bajkonurja v današnjem Kazahstanu poletela sovjetska sonda **Luna 1**. Bila je prvi človeški predmet, ki je dosegel **ubežno hitrost** (okoli 11,2 km/s, hitrost, pri kateri telo premaga Zemljino težnost in se ne vrne) in se za vedno oddaljil od Zemlje.",
+"Cilj je bil sicer drugačen: sonda naj bi trčila v Luno in dokazala, da Sovjeti zmorejo zadeti drugo nebesno telo. Zaradi napake pri nastavitvi časa za ugasnitev motorja pa je Luno zgrešila za okoli 6.000 kilometrov in šla mimo nje 4. januarja. Nato je zašla v orbito okoli Sonca, kjer kroži še danes, kot prvi umetni planetek.",
+"Sonda je kljub temu prinesla pomembno odkritje: izmerila je **sončni veter**, tok nabitih delcev, ki neprestano piha iz Sonca. Na poti je izpustila tudi oblak natrijevih hlapov, ki je žarel oranžno in so ga lahko opazovali s Zemlje, kar je bil prvi umetni komet. Vesoljska tekma med ZDA in Sovjetsko zvezo je bila v polnem teku: Sputnik je poletel le 15 mesecev prej, prvi človek na Luni pa je stopil deset let pozneje."
+]
+},
+"psych": {
+"title": "Zakaj je januar mesec novih začetkov",
+"concept": "Učinek novega začetka",
+"paras": [
+"Leta 2014 so raziskovalci **Hengchen Dai**, **Katherine Milkman** in **Jason Riis** opazovali, kdaj ljudje na Googlu iščejo besedo dieta, kdaj hodijo v fitnes in kdaj si zastavljajo cilje. Vzorec je bil jasen: zanimanje je poskočilo na začetku leta, pa tudi na začetku vsakega tedna, meseca, po rojstnem dnevu ali prazniku. Pojav so poimenovali **učinek novega začetka**.",
+"Razlaga je v tem, kako si predstavljamo čas. Mejniki, kot je novo leto, razdelijo življenje na poglavja. Stare napake in slabe navade tako pripišemo „staremu jazu“, ki je ostal v prejšnjem poglavju, in se počutimo, kot da smo dobili čist list. To poveča motivacijo, ker se manj obremenjujemo s preteklimi neuspehi.",
+"Slaba novica je, da motivacija kmalu upade: po nekaterih ocenah večina novoletnih zaobljub ne zdrži do februarja. Dobra novica je, da novih začetkov ni le enkrat na leto. Vsak ponedeljek, vsak prvi v mesecu ali selitev je priložnost za nov začetek.",
+"Za vsakdan: če ti je zaobljuba že spodletela, ne čakaj do naslednjega januarja. Izberi naslednji mejnik, na primer ponedeljek, in začni znova, tokrat z zelo majhnim korakom."
+]
+},
+"philo": {
+"title": "Nikoli ne stopiš dvakrat v isto reko",
+"concept": "Heraklit in nenehna sprememba",
+"paras": [
+"V grškem mestu Efez je okoli leta 500 pr. n. št. živel filozof **Heraklit**, ki so ga zaradi skrivnostnega sloga imenovali „temni“. Od njegove knjige so ostali le drobci, a eden je postal slaven: v isto reko ne moreš stopiti dvakrat, saj vanjo vedno priteka nova voda.",
+"Misel je globlja, kot se zdi. Reka ostaja ista reka z istim imenom, a voda v njej je vsak trenutek druga. Heraklit je trdil, da tako deluje ves svet: vse teče (gr. *panta rhei*), nič ni trajno. Stabilnost, ki jo vidimo, je le ravnotežje nasprotujočih si sil, kot napetost na loku ali liri. Brez sprememb in nasprotij ne bi bilo ničesar.",
+"Njegov sodobnik **Parmenid** je trdil ravno nasprotno: sprememba je iluzija, resnično bivajoče je eno in nespremenljivo. Spor med njima je zaznamoval vso grško filozofijo, Platon pa je poskušal oboje združiti: čutni svet se nenehno spreminja, ideje pa so večne. Povezava s Tezejevo ladjo, o kateri smo pisali pred božičem, je očitna.",
+"Heraklitov drobec ima še drugo plat: tudi ti nisi isti, ko drugič stopiš v reko. Za novo leto je to lepa misel. Človek, ki si ga bil lani, ni nujno človek, kakršen si danes."
+],
+"question": "Kaj je v tebi ostalo enako kot pred petimi leti, in kaj se je povsem spremenilo? Kaj od tega je resnično ti?"
+},
+"finance": {
+"title": "Ko plača raste, pa denarja ni več",
+"concept": "Inflacija življenjskega sloga",
+"paras": [
+"Poznaš nekoga, ki zasluži dvakrat več kot pred leti, pa mu ob koncu meseca še vedno zmanjka? To ni nujno slabo upravljanje denarja, ampak pogost pojav, ki mu pravimo **inflacija življenjskega sloga** (angl. *lifestyle creep*): ko dohodek raste, se počasi in skoraj neopazno povečajo tudi izdatki. Dražji telefon, boljše stanovanje, večkrat dostava hrane, dražja oblačila.",
+"Vsaka odločitev posebej je razumna, skupaj pa pojedo vso povišico. Razlog je v veliki meri psihološki: **hedonska prilagoditev**, o kateri smo pisali pred božičem, pomeni, da se na nov standard hitro navadimo in nas ne osrečuje več, pa tudi primerjanje s prijatelji, ki zaslužijo podobno.",
+"Preprosta obramba je pravilo polovice: ko dobiš povišico ali večji dohodek, polovico razlike takoj usmeri v varčevanje ali vlaganje, s polovico pa si privošči nekaj novega. Tako uživaš v napredku, hkrati pa tvoje premoženje raste. Če iz 1.200 € preideš na 1.500 €, je to 150 € več na mesec za prihodnost, ki v 20 letih pri 6-odstotnem donosu naraste na okoli 69.000 €."
+],
+"tip": "Nastavi samodejni prenos na varčevalni račun tik po plači, in ko se plača zviša, znesek prenosa zvišaj isti dan."
+},
+"hack": {
+"title": "Kdaj, kje, kako: formula, ki uresniči zaobljube",
+"area": "Življenjski slog",
+"paras": [
+"Zaobljube, kot je „letos bom več telovadil“, večinoma propadejo, ker so preveč nejasne. Psiholog **Peter Gollwitzer** je raziskoval preprosto orodje, ki mu pravimo **namera izvedbe** (angl. *implementation intention*): namesto cilja si v naprej določiš točen kdaj, kje in kako, v obliki „če X, potem Y“.",
+"Pregled 94 raziskav iz leta 2006 je pokazal, da takšno načrtovanje precej poveča možnost, da ljudje res izpeljejo nameravano, od telovadbe in zdrave prehrane do učenja. V eni raziskavi o telovadbi je z nameravanim vadila okoli tretjina ljudi, ki so imeli samo motivacijo, med tistimi, ki so zapisali natančen načrt, pa več kot 90 odstotkov.",
+"**Kako:** zaobljubo pretvori v stavek „Ko [čas ali dogodek], bom [dejanje] v/na [kraj].“ Na primer: „Ko v ponedeljek, sredo in petek pridem domov iz šole, se takoj preoblečem in grem za 20 minut tečt okoli bloka.“ Še bolje deluje, če novo navado pripneš na obstoječo: „Ko si zjutraj skuham kavo, naredim 10 sklecev.“"
+]
+},
+"sport": [
+"**Liverpool** je po zaostanku premagal Aston Villo kar s 5:2. V Villi se pritožujejo na rdeči karton Tyrona Mingsa. Rdeči danes ob 16.00 doma gostijo Coventry, že v torek pa gostujejo pri Sunderlandu.",
+"**Barcelona** se danes po božičnem premoru vrača s katalonskim derbijem proti Espanyolu.",
+"Angležinja **Beau Greaves** je kot prva ženska v zgodovini prišla med najboljših 16 na svetovnem prvenstvu v pikadu PDC, kjer se ženske merijo z moškimi.",
+"Real Madrid naj bi se po poročanju BBC s Manchester Unitedom dogovoril za prestop mladega JJ Gabriela s triletno pogodbo.",
+"**Spursi** so sredi dolge turneje v gosteh: po tekmah v Charlottu in Washingtonu jih v ponedeljek zgodaj zjutraj čaka Minnesota."
+],
+"games": [
+{
+"team": "Liverpool",
+"sport": "nogomet",
+"color": "#c8102e",
+"items": [
+{
+"date": "2027-01-02",
+"time": "16:00",
+"opp": "Coventry City",
+"home": true,
+"comp": "Premier League"
+},
+{
+"date": "2027-01-05",
+"time": "21:15",
+"opp": "Sunderland",
+"home": false,
+"comp": "Premier League"
+},
+{
+"date": "2027-01-09",
+"time": "18:15",
+"opp": "Nottingham Forest",
+"home": false,
+"comp": "Pokal FA"
+},
+{
+"date": "2027-01-13",
+"time": "21:00",
+"opp": "Crystal Palace",
+"home": true,
+"comp": "Ligaški pokal"
+}
+]
+},
+{
+"team": "Barcelona",
+"sport": "nogomet",
+"color": "#a50044",
+"items": [
+{
+"date": "2027-01-02",
+"time": null,
+"opp": "Espanyol",
+"home": true,
+"comp": "La Liga"
+},
+{
+"date": "2027-01-10",
+"time": null,
+"opp": "Osasuna",
+"home": true,
+"comp": "La Liga"
+}
+]
+},
+{
+"team": "LA Lakers",
+"sport": "košarka",
+"color": "#552583",
+"items": [
+{
+"date": "2027-01-03",
+"time": "02:00",
+"opp": "Chicago Bulls",
+"home": false,
+"comp": "NBA"
+}
+]
+},
+{
+"team": "San Antonio Spurs",
+"sport": "košarka",
+"color": "#8a8d8f",
+"items": [
+{
+"date": "2027-01-04",
+"time": "01:00",
+"opp": "Minnesota Timberwolves",
+"home": false,
+"comp": "NBA"
+},
+{
+"date": "2027-01-07",
+"time": "02:00",
+"opp": "Indiana Pacers",
+"home": true,
+"comp": "NBA"
+}
+]
+},
+{
+"team": "Cedevita Olimpija",
+"sport": "košarka",
+"color": "#00843d",
+"items": [],
+"note": "Naslednjo tekmo (liga ABA po božiču) dodamo, ko bo potrjena."
+},
+{
+"team": "NK Olimpija",
+"sport": "nogomet",
+"color": "#00a650",
+"items": [
+{
+"date": "2027-01-31",
+"time": "14:00",
+"opp": "Bravo",
+"home": true,
+"comp": "Prva liga"
+}
+],
+"note": "Prva liga je na zimskem premoru."
+}
+],
+"word": {
+"word": "palimpsest",
+"pron": "pa-limp-SEST",
+"origin": "Iz grškega *palimpsestos*, „znova postrgan“. V srednjem veku je bil pergament drag, zato so menihi staro besedilo postrgali in čez napisali novo. Pod njim je pogosto ostala vidna sled starega.",
+"meaning": "Dobesedno rokopis, napisan čez izbrisano starejše besedilo. V prenesenem pomenu vse, kar nosi plasti preteklosti, ki se vidijo skozi novo: mesto, obraz, človek.",
+"example": "„Ljubljana je pravi palimpsest: rimska Emona, srednjeveško mesto, baročne cerkve in Plečnik, vse se prekriva.“"
+},
+"sources": [
+{
+"label": "ABC News: Kuba po ameriškem napadu",
+"url": "https://www.abc.net.au/news/2026-12-31/cuba-vows-not-to-kneel-before-us/107546626"
+},
+{
+"label": "World in Summary, 1. 1. 2027",
+"url": "https://www.worldinsummary.com/editions/2027-01-01/"
+},
+{
+"label": "World in Summary, 31. 12. 2026",
+"url": "https://www.worldinsummary.com/editions/2026-12-31/"
+},
+{
+"label": "Eurasia Review: Hasina na meji",
+"url": "https://www.eurasiareview.com/01012027-after-seeking-her-extradition-why-wasnt-hasina-arrested-when-she-was-ready-to-step-into-bangladesh-oped/"
+},
+{
+"label": "Empire of the Kop: Liverpoolov razpored",
+"url": "https://empireofthekop.com/2026/12/22/updated-liverpool-fixture-schedule-for-january-and-february"
+}
+]
+},
+{
 "date": "2026-12-28",
 "headline": "Profesor kemije je novi predsednik Srbije",
 "lede": "Radomir Saičić je s skoraj 85 odstotki glasov zmagal na srbskih predsedniških volitvah in zaključil Vučićevo dobo. Danes se iz izgnanstva vrača Šejk Hasina, Rusija zavrača trajno premirje, El Niño pa povzroča poplave na dveh celinah. Za učenje: učinek sidranja, problem indukcije in prvi kino.",
